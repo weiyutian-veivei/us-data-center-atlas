@@ -1,8 +1,6 @@
 /* Section 4, parts 7 and 9: the prompts that were actually given and the problems that remain.
    Written by hand as a record of the work. Counts appear as {tokens} that howto.js fills from stats.json. */
 window.HOW_PROMPTS = `
-<p>The site was built in one working session with Claude (model Claude Fable 5.2), running in the Claude app with Claude Code’s tools: a shell, file editing, a browser and a link to GitHub. The instructor’s “How Claude built this site” page was the brief. Its workflow was followed in order, but the code here was written from scratch; none of the instructor’s source code or data files was copied.</p>
-
 <h3>The prompts, in order</h3>
 <div class="prompt"><span class="who">Prompt 1 · Weiyu</span>Pasted the midterm assignment (build your own copy of the atlas; sections 1, 2 and 4 required, section 3 optional; submit the site link, a Datawrapper line chart, a Flourish treemap and an AI statement) and asked Claude, in Chinese, to take a look at it first.</div>
 <p>Claude read the instructor’s atlas and its build notes and listed what the assignment needs and what only the student can do. It did not build anything yet.</p>
