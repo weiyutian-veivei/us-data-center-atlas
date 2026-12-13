@@ -13,22 +13,6 @@ window.HOW_PROMPTS = `
 <div class="prompt"><span class="who">Later prompt · Weiyu</span>After the first three sections were live, asked what section 3 was and said, in Chinese, “we want to add it”, then “go ahead, and get the file for me.” Claude had offered a full version (with hubs and a regression) or a simpler one and recommended the simpler one; it was built that way.</div>
 <div class="prompt"><span class="who">Prompt written by Claude, given to ChatGPT by Weiyu</span>“Create a Flourish Treemap (Hierarchy template) from the attached CSV and publish it publicly. Use the CSV exactly as given … Nesting: State, then Policy type. Size by: Policies. … Do not change, add, merge or drop any rows. … After publishing, report the public URL, the sum of all values and the number of states shown.”</div>
 
-<h3>What Claude did, step by step</h3>
-<ol>
-  <li><b>Read the workflow.</b> The instructor’s build notes list 41 prompts in nine groups (A to I). Groups A to D, F, G, H and I were followed. Group E, the optional “Backlash next door” analysis, was added later in a simpler form.</li>
-  <li><b>Checked the data before building</b> (instructor’s prompts 1 to 3). Opened both sources in a browser, counted rows by status, type and level, looked for missing coordinates, bad dates, duplicates and misspelled places. Compared the two filtered totals with the instructor’s published figures.</li>
-  <li><b>Got the raw files.</b> Claude’s own workspace cannot download from the web, so Weiyu saved the two CSV files from the sources’ own download options and Claude copied them, unchanged, into <code>data/raw/</code>.</li>
-  <li><b>Wrote the build script</b> (<code>scripts/build.mjs</code>): filters, cleaning, county matching, the policy-type rule, the state tables, the two chart files and the validation report.</li>
-  <li><b>Matched every policy to a county.</b> {corrections} localities did not match by name. Each was looked up and recorded with a reason in <code>data/manual/county_overrides.csv</code>, including a South Carolina county that the database files under Alabama.</li>
-  <li><b>Built the local-restrictions map</b> (prompts 6 to 8, 12, 38, 39): county colours by strongest action, lighter for expired moratoria, type buttons, a clickable legend, a “hide expired” box, a county info box and a state table.</li>
-  <li><b>Built the operating-sites map</b> (prompts 13 to 16, 36, 37, 40, 41): dots sized by class, orange for pushback, dashed for uncertain locations, zoom, tooltips, a details box with pushback links, search on Enter, and a state table with column definitions.</li>
-  <li><b>Combined them</b> into one site with tabs, operating data centers first (prompt 17), and checked desktop and phone widths in light and dark mode (prompt 18).</li>
-  <li><b>Wrote an independent check</b> (<code>scripts/verify.py</code>) that recounts everything from the raw files in a second language and compares it with the site (prompt 27).</li>
-  <li><b>Made the two charts</b> from files written by the build (prompts 9 to 11, 30 to 32). Claude built and published the per-year line chart in Weiyu’s Datawrapper account through the browser. Claude could not sign in to Flourish, so ChatGPT built the state-by-type treemap in Weiyu’s Flourish account from the build’s CSV. Claude then opened the published treemap, read the data it contains and compared it row by row with the CSV: the rows are identical. Its first version used different colours from the map; Weiyu had ChatGPT restyle it to the map’s three colours and Claude checked the data again afterwards. Both charts are embedded with the embed codes those services provide (prompt 33).</li>
-  <li><b>Added section 3 afterwards</b> (prompts 20, 21, 23 and 26, in simplified form). Downloaded the GeoNames U.S. file for town coordinates, grouped the policies into places, measured each place’s distance to every proposal logged before it, and compared the result with every U.S. town on the same dates. No random sampling is used, so the numbers are the same on every run.</li>
-  <li><b>Wrote this page</b> (prompt 28) and <b>published</b> the repository to GitHub Pages (prompts 34 and 35).</li>
-</ol>
-
 <h3>Where this build differs from the instructor’s</h3>
 <ul>
   <li>The instructor’s site is one file with the data beside it. This one separates raw data, scripts, generated data and page code, and adds a second-language recount.</li>
