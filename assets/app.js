@@ -12,13 +12,14 @@
   const link = (u, t) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t || host(u))} ↗</a>`;
   const plural = (n, one, many) => `${fmt(n)} ${n === 1 ? one : many || one + 's'}`;
 
-  let base, facilities, policies, S;
+  let base, facilities, policies, S, B = null;
   try {
     [base, facilities, policies, S] = await Promise.all(['basemap', 'facilities', 'policies', 'stats'].map((f) => fetch(`data/site/${f}.json`).then((r) => { if (!r.ok) throw new Error(f); return r.json(); })));
   } catch (e) {
     $('#loading').textContent = 'The data files could not be loaded. If you opened index.html directly, serve the folder with a local web server instead.';
     return;
   }
+  try { B = await fetch('data/site/backlash.json').then((r) => (r.ok ? r.json() : null)); } catch { B = null; }
   $('#loading').remove();
   const O = S.operating, R = S.restrictions, T = S.typeLabel;
   const stName = Object.fromEntries(base.states.map((s) => [s.abbr, s.name]));
@@ -37,7 +38,7 @@
   document.addEventListener('scroll', hideTip, { passive: true });
 
   /* ------------------------------------------------------------------- routing */
-  const pages = ['operating', 'restrictions', 'howto'];
+  const pages = ['operating', 'restrictions', 'backlash', 'howto'];
   const route = () => {
     const id = pages.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'operating';
     pages.forEach((p) => { $('#' + p).hidden = p !== id; });
@@ -332,10 +333,113 @@
     <p><b>What counts.</b> Of ${fmt(R.allRows)} entries in the database, ${fmt(R.localRows)} are local. The map keeps the ${fmt(R.total)} with status “Passed” or “Signed/Enacted”. The database lists mechanisms, not one type per policy, so each policy is filed under its strongest one. ${fmt(R.nonZoningOther)} of the “zoning &amp; other rules” have no zoning or land-use mechanism at all (for example tax exemptions), so not every item here restricts data centers.</p>
     <p><b>Last updated</b> ${day(S.asOf)}.</p>`;
 
+  /* ================================================================ SECTION 3 */
+  if (B) {
+    const K = B.stats, near = K.nearMiles, b0 = K.bands[0];
+    const propById = Object.fromEntries(B.proposals.map((p) => [p.id, p]));
+    const polById = Object.fromEntries(policies.map((p) => [p.id, p]));
+    const dayCount = (n) => (n >= 60 ? `${fmt(Math.round(n / 30.44))} months` : `${fmt(n)} days`);
+    $('#bkTitle').textContent = `${fmt(K.linked)} of ${fmt(K.placesDated)} places that restricted data centers had a proposal within ${near} miles first`;
+    $('#bkLede').innerHTML = `That is ${K.linkedShare}%. For an ordinary U.S. town on the same dates, the figure is ${b0.towns}%, or ${b0.townsSameState}% when each place is compared only with towns in its own state. Restrictions cluster near proposals, but ${fmt(K.placesDated - K.linked)} places acted with no proposal on record within ${near} miles.`;
+    $('#bkKpis').innerHTML = [
+      [fmt(K.places), 'places that passed a restriction', `the ${fmt(K.policies)} policies come from ${fmt(K.places)} towns and counties`],
+      [K.linkedShare + '%', `followed a proposal within ${near} miles`, `${fmt(K.linked)} places; likely range ${K.linkedInterval[0]}–${K.linkedInterval[1]}%`],
+      [b0.towns + '%', 'of ordinary towns, same dates', `${b0.townsSameState}% for towns in the same states`],
+      [dayCount(K.medianGapDays), 'median wait', 'from the first nearby proposal being logged to the restriction'],
+    ].map(([b, s, m]) => `<div class="kpi"><b>${b}</b><span>${s}</span><small>${m}</small></div>`).join('');
+
+    const bkState = { show: 'linked', sel: null };
+    const bk = makeMap('bk', '#bkMap', (k) => {
+      const f = 1 / Math.pow(k, 0.62);
+      bkPlaces.attr('r', (d) => (d.link ? 4.2 : 3.2) * f);
+      bkProps.attr('transform', (d) => `translate(${d.x},${d.y}) scale(${f})`);
+    });
+    bk.g.append('g').selectAll('path').data(base.states).join('path').attr('class', 'state').attr('d', (d) => d.d);
+    const placesXY = B.places.filter((p) => p.x !== null);
+    const links = placesXY.filter((p) => p.link && propById[p.link.proposal]);
+    const bkLines = bk.g.append('g').selectAll('line').data(links).join('line').attr('class', 'linkline')
+      .attr('x1', (d) => d.x).attr('y1', (d) => d.y).attr('x2', (d) => propById[d.link.proposal].x).attr('y2', (d) => propById[d.link.proposal].y);
+    const bkProps = bk.g.append('g').selectAll('path').data(B.proposals).join('path')
+      .attr('class', (d) => `prop${d.linked ? '' : ' faint'}`).attr('d', 'M0,-4.2L4.2,0L0,4.2L-4.2,0Z').attr('transform', (d) => `translate(${d.x},${d.y})`)
+      .on('mousemove', (ev, d) => showTip(`<b>${esc(d.name)}</b>${esc([d.city, d.state].filter(Boolean).join(', '))}<br>${esc(d.status)}<br>Logged ${day(d.created)}`, ev))
+      .on('mouseleave', hideTip);
+    const bkPlaces = bk.g.append('g').selectAll('circle').data(placesXY).join('circle')
+      .attr('class', (d) => `place t-${d.type}${d.link ? '' : ' unlinked'}`).attr('cx', (d) => d.x).attr('cy', (d) => d.y).attr('r', (d) => (d.link ? 4.2 : 3.2))
+      .attr('tabindex', 0).attr('aria-label', (d) => `${d.name}, ${d.state}`)
+      .on('mousemove', (ev, d) => showTip(`<b>${esc(d.name)}, ${d.state}</b>${esc(T[d.type])}, first passed ${day(d.date)}<br>${d.link ? `Proposal ${d.link.miles} miles away, logged earlier` : d.nearestPriorMiles === null ? 'No earlier proposal on record' : `Nearest earlier proposal: ${d.nearestPriorMiles} miles`}`, ev))
+      .on('mouseleave', hideTip)
+      .on('click', (ev, d) => showPlace(d)).on('keydown', (ev, d) => { if (ev.key === 'Enter') showPlace(d); });
+    const bkPanel = $('#bkPanel');
+    const bkPaint = () => {
+      const all = bkState.show === 'all';
+      bkProps.classed('hide', (d) => !all && !d.linked);
+      bkPlaces.classed('hide', (d) => !all && !d.link);
+      $$('#bkShow button').forEach((b) => b.classList.toggle('on', b.dataset.v === bkState.show));
+      $('#bkSummary').innerHTML = all
+        ? `Showing all <b>${fmt(B.proposals.length)} proposals</b> and all <b>${fmt(placesXY.length)} places</b>. Faded marks have no link.`
+        : `Showing the <b>${fmt(links.length)} places</b> that acted after a proposal had been logged within ${near} miles, each joined to the nearest such proposal.`;
+    };
+    function bkHome() {
+      bkState.sel = null; $$('#bkMap .sel,#bkMap .hl').forEach((e) => e.classList.remove('sel', 'hl'));
+      const closest = [...links].sort((a, b) => a.link.miles - b.link.miles || a.name.localeCompare(b.name)).slice(0, 8);
+      bkPanel.innerHTML = `<h3>How to read the map</h3><p class="hint">A purple diamond is a data center proposal. A circle is a town or county that passed a restriction. A line joins a restriction to the nearest proposal that was logged before it, if one lay within ${near} miles. Click a circle for the details.</p>
+        <h3 style="margin-top:16px">Closest pairs</h3><p class="meta">Restrictions passed nearest to an earlier proposal.</p>
+        <ul class="list">${closest.map((p) => `<li><button class="row" data-place="${B.places.indexOf(p)}"><b>${esc(p.name)}, ${p.state}</b><small>${p.link.miles} miles from ${esc(propById[p.link.proposal].name)}</small></button></li>`).join('')}</ul>`;
+    }
+    function showPlace(d) {
+      bkState.sel = d; $$('#bkMap .sel,#bkMap .hl').forEach((e) => e.classList.remove('sel', 'hl'));
+      bkPlaces.filter((x) => x === d).classed('sel', true).raise();
+      bkLines.filter((x) => x === d).classed('hl', true);
+      if (d.link) bkProps.filter((x) => x.id === d.link.proposal).classed('hl', true).raise();
+      const pr = d.link && propById[d.link.proposal], fp = d.link && propById[d.link.firstNearby];
+      const rows = d.policyIds.map((id) => polById[id]).filter(Boolean).sort(newest);
+      bkPanel.innerHTML = `<button class="back" data-home="1">← Back to overview</button><h3>${esc(d.name)}, ${esc(stName[d.state])}</h3>
+        <p class="meta">${plural(d.policies, 'policy', 'policies')} · first passed ${day(d.date)} · placed at the ${d.located === 'town' ? `town of ${esc(d.matched)}` : 'centre of the county'}</p>
+        ${d.link ? `<dl><dt>Nearest earlier proposal</dt><dd>${esc(pr.name)}${pr.city ? `, ${esc(pr.city)}` : ''}, ${pr.state} (${esc(pr.status.toLowerCase())})</dd><dt>Distance</dt><dd>${d.link.miles} miles</dd><dt>Logged</dt><dd>${day(pr.created)}</dd>
+          <dt>First nearby proposal</dt><dd>${fp && fp.id !== pr.id ? `${esc(fp.name)}, logged ${day(fp.created)}` : 'the same one'}</dd><dt>Wait</dt><dd>${dayCount(d.link.gapDays)} from the first nearby proposal to this restriction</dd></dl>`
+      : `<p><b>No link.</b> ${d.nearestPriorMiles === null ? 'No proposal had been logged anywhere before this place acted.' : `The nearest proposal logged before this place acted was ${d.nearestPriorMiles} miles away.`}${d.nearAnyTime ? ` A proposal within ${near} miles was logged later.` : ''}</p>`}
+        <ul class="list">${rows.map(polLine).join('')}</ul>`;
+    }
+    $('#bkShow').addEventListener('click', (ev) => { const b = ev.target.closest('button'); if (b) { bkState.show = b.dataset.v; bkPaint(); } });
+    bkPanel.addEventListener('click', (ev) => {
+      const r = ev.target.closest('[data-place]');
+      if (r) { const d = B.places[+r.dataset.place]; showPlace(d); bk.to({ x: d.x - 45, y: d.y - 30, width: 90, height: 60 }); }
+      else if (ev.target.closest('[data-home]')) { bkHome(); bk.reset(); }
+    });
+    const bkHover = (ev, on) => { const r = ev.target.closest('[data-place]'); if (r) { const d = B.places[+r.dataset.place]; bkPlaces.filter((x) => x === d).classed('hl', on); bkLines.filter((x) => x === d).classed('hl', on); } };
+    bkPanel.addEventListener('mouseover', (ev) => bkHover(ev, true)); bkPanel.addEventListener('mouseout', (ev) => bkHover(ev, false));
+    bkPaint(); bkHome();
+    $('#bkLegend').innerHTML = `<span class="it"><svg width="14" height="14" aria-hidden="true"><path class="prop" d="M7,1L13,7L7,13L1,7Z"/></svg>Data center proposal</span>`
+      + [['ban', 'Ban'], ['moratorium', 'Moratorium'], ['zoning', 'Zoning & other rules']].map(([t, l]) => `<span class="it"><svg width="14" height="14" aria-hidden="true"><circle class="place t-${t}" cx="7" cy="7" r="5"/></svg>${l}</span>`).join('')
+      + `<span class="it"><svg width="26" height="14" aria-hidden="true"><line class="linkline" x1="1" y1="7" x2="25" y2="7"/></svg>Restriction followed a proposal within ${near} miles</span>`;
+
+    const maxShare = Math.max(...K.bands.flatMap((b) => [b.share, b.towns, b.townsSameState]));
+    const barLine = (label, v, col) => `<div class="barline"><span>${label}</span><i style="width:${(v / maxShare) * 100}%;background:${col}"></i><b>${v}%</b></div>`;
+    $('#bkBands').innerHTML = `<div class="bandkey"><span class="it"><span class="sw" style="background:var(--accent)"></span> Places that restricted</span><span class="it"><span class="sw" style="background:var(--mute)"></span> All U.S. towns</span><span class="it"><span class="sw" style="background:var(--line)"></span> Towns in the same states</span></div>`
+      + K.bands.map((b) => `<div class="bandrow"><div class="lab">${esc(b.label)}</div><div class="bars">${barLine(`Restricted (${fmt(b.places)})`, b.share, 'var(--accent)')}${barLine('All towns', b.towns, 'var(--mute)')}${barLine('Same-state towns', b.townsSameState, 'var(--line)')}</div></div>`).join('');
+    $('#bkBandNote').innerHTML = `Each of the ${fmt(K.placesDated)} places is sorted by the distance to the nearest proposal logged before its first restriction. The comparison uses all ${fmt(K.comparisonTowns)} U.S. towns with a listed population, measured on the same dates. If restrictions were unrelated to proposals, the three bars in each row would be about the same length.`;
+    const diff = (a, b) => `${a > b ? 'more' : 'less'} common`;
+    $('#bkReading').innerHTML = `<ul>
+      <li><b>Places that restrict are more often close to a proposal.</b> ${K.linkedShare}% had one logged within ${near} miles beforehand, against ${b0.towns}% of towns in general, a gap of ${Math.abs(K.linkedVsTowns)} points. Comparing only within the same states the gap is ${Math.abs(K.linkedVsTownsSameState)} points, so part of the pattern is simply that restrictions and proposals are in the same states.</li>
+      <li><b>It differs by type.</b> ${['ban', 'moratorium', 'zoning'].map((t) => `${K.linkedByType[t].share}% of places whose strongest action is a ${T[t].toLowerCase().replace(/ rules$/, ' rule').replace('zoning & other rule', 'zoning or other rule')} (${fmt(K.linkedByType[t].linked)} of ${fmt(K.linkedByType[t].places)})`).join(', ')} followed a nearby proposal.</li>
+      <li><b>The wait is short.</b> Half of the linked places acted within ${dayCount(K.medianGapDays)} of the first nearby proposal being logged.</li>
+      <li><b>This is not proof of cause.</b> A proposal being logged nearby first does not show the restriction was a response to it. Towns near proposals may differ in other ways, and one large proposal can sit within ${near} miles of many towns.</li>
+      <li><b>“Before” means logged before.</b> FracTracker records the day a row was added, not the day a project was announced, and its log starts on ${day(K.firstLogged)}. A project can be public for months before it is logged, so some real links are missed: ${K.nearAnyTimeShare}% of places have a proposal within ${near} miles if timing is ignored. Counting only the ${fmt(K.afterStart)} places that acted after the log began gives ${K.afterStartLinkedShare}%.</li>
+      <li><b>The definition of a proposal matters.</b> Here it is every project that is not yet an existing facility (${fmt(K.proposals)} rows: ${Object.entries(K.proposalsByStatus).map(([k, v]) => `${fmt(v)} ${k.toLowerCase()}`).join(', ')}). With only the rows marked “Proposed” (${fmt(K.strictProposals)}), the share falls to ${K.strictLinkedShare}%.</li>
+      <li><b>Locations are approximate.</b> ${fmt(K.locatedTown)} places are measured from the town itself and ${fmt(K.locatedCounty)} from the centre of their county, which in a large county can be tens of miles from where people live. ${fmt(K.townLevelFallback)} town actions could not be found in the gazetteer and also use the county centre.</li>
+      <li><b>The comparison towns are a choice.</b> They are every U.S. populated place with a listed population in GeoNames. A different set, for example only larger towns, would give a different baseline.</li>
+    </ul>`;
+    $('#bkSource').innerHTML = `<p><b>Sources.</b> Proposals: data provided by FracTracker Alliance (${asOfYear}), <a href="https://www.fractracker.org/data-centers/" target="_blank" rel="noopener">fractracker.org/data-centers</a>. Restrictions: Bridges et al. (2026), The Data Center Policy Database, <a href="https://doi.org/10.17613/PVSTG-4A775" target="_blank" rel="noopener">doi.org/10.17613/PVSTG-4A775</a>. Town locations and the comparison towns: <a href="https://www.geonames.org/" target="_blank" rel="noopener">GeoNames</a>, CC BY 4.0.</p>
+      <p><b>Method.</b> Straight-line distance between each restricting place and each proposal; a link needs the proposal to be logged on an earlier day and to lie within ${near} miles. The comparison is exact, not sampled: every town is measured on every date. ${fmt(K.proposalsNoDate)} proposal rows with no usable date are left out. This is a simpler version of the instructor’s analysis: it has no hubs, state scatter plots or regression.</p>
+      <p><b>Last updated</b> ${day(S.asOf)}.</p>`;
+  } else {
+    $('#backlash').innerHTML = '<p class="loading">The section 3 data file is missing. Run node scripts/build_backlash.mjs.</p>';
+  }
+
   /* ================================================================ SECTION 4 + footer */
-  if (window.renderHowTo) window.renderHowTo({ S, O, R, fmt, day, esc, andList, pct, plural, link });
+  if (window.renderHowTo) window.renderHowTo({ S, O, R, K: B && B.stats, fmt, day, esc, andList, pct, plural, link });
   $('#footer').innerHTML = `<p><b>U.S. Data Center Atlas</b> · Weiyu Tian · DPI 851M midterm, Harvard Kennedy School · Data retrieved ${day(S.asOf)}</p>
-    <p>Operating sites: data provided by FracTracker Alliance (${asOfYear}), <a href="https://www.fractracker.org/data-centers/" target="_blank" rel="noopener">fractracker.org/data-centers</a>. Local restrictions: Bridges et al. (2026), The Data Center Policy Database, <a href="https://doi.org/10.17613/PVSTG-4A775" target="_blank" rel="noopener">doi.org/10.17613/PVSTG-4A775</a>. Base map: U.S. Census Bureau boundaries via us-atlas.</p>
+    <p>Operating sites: data provided by FracTracker Alliance (${asOfYear}), <a href="https://www.fractracker.org/data-centers/" target="_blank" rel="noopener">fractracker.org/data-centers</a>. Local restrictions: Bridges et al. (2026), The Data Center Policy Database, <a href="https://doi.org/10.17613/PVSTG-4A775" target="_blank" rel="noopener">doi.org/10.17613/PVSTG-4A775</a>. Town locations in section 3: GeoNames, CC BY 4.0. Base map: U.S. Census Bureau boundaries via us-atlas.</p>
     <p>Both sources are still being compiled. A blank area means nothing has been logged there, not that nothing exists.</p>`;
   route();
 })();

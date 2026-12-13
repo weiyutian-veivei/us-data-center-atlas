@@ -14,6 +14,7 @@
     <nav class="tabs" aria-label="Sections">
       <a href="#operating" data-tab="operating">Operating data centers</a>
       <a href="#restrictions" data-tab="restrictions">Local restrictions</a>
+      <a href="#backlash" data-tab="backlash">Backlash next door</a>
       <a href="#howto" data-tab="howto">How Claude built this site</a>
     </nav>
   </div>
@@ -108,6 +109,42 @@
   </div>
 
   <div class="source" id="rsSource"></div>
+</section>
+
+<!-- ============================== 3. BACKLASH NEXT DOOR ============================== -->
+<section id="backlash" class="page" hidden>
+  <p class="kicker">Section 3 · Backlash next door</p>
+  <h1 id="bkTitle"></h1>
+  <p class="lede" id="bkLede"></p>
+  <div class="kpis" id="bkKpis"></div>
+
+  <div class="mapcard">
+    <div class="mapcol">
+      <div class="controls">
+        <div>
+          <span class="ctl-label">Show</span>
+          <div class="seg" id="bkShow">
+            <button type="button" data-v="linked" class="on">Linked pairs only</button>
+            <button type="button" data-v="all">All proposals and places</button>
+          </div>
+        </div>
+        <div class="zoomer" data-map="bk"><button type="button" data-z="in" aria-label="Zoom in">+</button><button type="button" data-z="out" aria-label="Zoom out">−</button><button type="button" data-z="reset">Reset</button></div>
+      </div>
+      <p class="sub" id="bkSummary"></p>
+      <div class="mapbox"><svg id="bkMap" viewBox="0 0 975 610" role="img" aria-label="Map linking data center proposals to nearby local restrictions that followed"></svg></div>
+      <div class="legend" id="bkLegend"></div>
+    </div>
+    <aside class="panel" id="bkPanel" aria-live="polite"></aside>
+  </div>
+
+  <h2>How far was the nearest earlier proposal?</h2>
+  <p class="sub" id="bkBandNote"></p>
+  <div class="bands" id="bkBands"></div>
+
+  <h2>What this does and does not show</h2>
+  <div class="prose" id="bkReading"></div>
+
+  <div class="source" id="bkSource"></div>
 </section>
 
 <!-- ========================== 4. HOW CLAUDE BUILT THIS SITE ========================== -->

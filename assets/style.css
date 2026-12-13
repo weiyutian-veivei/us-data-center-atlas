@@ -3,7 +3,7 @@
   --land:#e7e4dc; --land-line:#ffffff; --county-line:#f3f1ea;
   --dot:#2f5f86; --dot-line:#ffffff; --push:#e8590c;
   --ban:#8f1d2c; --mor:#e39a12; --mor-exp:#f4dca6; --zon:#2a6f97;
-  --accent:#0f5c63; --hl:#111;
+  --accent:#0f5c63; --hl:#111; --prop:#6d3fc4;
   --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
   --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
 }
@@ -13,7 +13,7 @@
     --land:#2a3038; --land-line:#13161a; --county-line:#22272e;
     --dot:#7db4de; --dot-line:#13161a; --push:#ff8a3d;
     --ban:#e0566a; --mor:#f0b23a; --mor-exp:#7a6431; --zon:#5aa9d6;
-    --accent:#6fc6cd; --hl:#fff;
+    --accent:#6fc6cd; --hl:#fff; --prop:#b9a0f5;
   }
 }
 *{box-sizing:border-box}
@@ -138,3 +138,25 @@ td .bar{display:inline-block;height:8px;background:var(--dot);border-radius:2px;
   input[type=search]{width:100%}
   .kpi b{font-size:25px}
 }
+
+/* section 3 */
+.prop{fill:var(--prop);stroke:var(--dot-line);stroke-width:.6;vector-effect:non-scaling-stroke;cursor:pointer}
+.prop.faint{fill-opacity:.28;stroke-opacity:.3}
+.prop.hl{stroke:var(--hl);stroke-width:2}
+.linkline{stroke:var(--ink);stroke-width:1;stroke-opacity:.55;vector-effect:non-scaling-stroke;pointer-events:none}
+.linkline.hl{stroke-opacity:1;stroke-width:2.2}
+.place{stroke:var(--dot-line);stroke-width:.8;vector-effect:non-scaling-stroke;cursor:pointer}
+.place.t-ban{fill:var(--ban)}.place.t-moratorium{fill:var(--mor)}.place.t-zoning{fill:var(--zon)}
+.place.unlinked{fill-opacity:.3;stroke-opacity:.4}
+.place.sel,.place.hl{stroke:var(--hl);stroke-width:2.4;fill-opacity:1}
+.hide{display:none}
+.bands{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 16px}
+.bandrow{display:grid;grid-template-columns:190px minmax(0,1fr);gap:4px 14px;padding:9px 0;border-top:1px solid var(--line);align-items:center}
+.bandrow:first-of-type{border-top:0}
+.bandrow .lab{font-weight:600;font-size:14.5px}
+.bars{display:grid;gap:4px}
+.barline{display:grid;grid-template-columns:150px minmax(0,1fr) 54px;gap:8px;align-items:center;font-size:13px;color:var(--ink2)}
+.barline i{display:block;height:13px;border-radius:2px;min-width:1px}
+.barline b{font-variant-numeric:tabular-nums;color:var(--ink);text-align:right}
+.bandkey{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--ink2);margin-bottom:6px}
+@media (max-width:600px){.bandrow{grid-template-columns:1fr}.barline{grid-template-columns:112px minmax(0,1fr) 48px}}

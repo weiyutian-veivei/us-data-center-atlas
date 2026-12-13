@@ -1,5 +1,5 @@
 /* Section 4 text. Numbers are filled in from data/site/stats.json; the prose records what was actually done. */
-window.renderHowTo = function ({ S, O, R, fmt, day, esc, andList, pct, plural, link }) {
+window.renderHowTo = function ({ S, O, R, K, fmt, day, esc, andList, pct, plural, link }) {
   const $ = (s) => document.querySelector(s);
   const snap = S.snapshot, T = S.typeLabel;
   const noSites = O.statesWithNone.filter((s) => s !== 'District of Columbia');
@@ -12,6 +12,8 @@ window.renderHowTo = function ({ S, O, R, fmt, day, esc, andList, pct, plural, l
     <p>Compiled by the DIGS Lab at the University of Virginia (Bridges et al., 2026, ${link('https://doi.org/10.17613/PVSTG-4A775', 'doi.org/10.17613/PVSTG-4A775')}). The full dataset was downloaded with the “Download full dataset (CSV)” button at ${link('https://www.datacenterpolicy.com/database', 'datacenterpolicy.com/database')} on ${day(S.asOf)}: ${fmt(R.allRows)} federal, state and local entries, of which ${fmt(R.localRows)} are local.</p>
     <h3>Base map</h3>
     <p>County and state outlines are U.S. Census Bureau cartographic boundaries as packaged in us-atlas 3 (<code>counties-10m.json</code>), projected with d3’s Albers USA projection at build time.</p>
+    <h3>GeoNames — town locations for section 3</h3>
+    <p>The U.S. file from ${link('https://download.geonames.org/export/dump/', 'download.geonames.org')} (CC BY 4.0), downloaded ${day(S.asOf)}. <code>scripts/prepare_geonames.py</code> keeps only populated places and townships; that extract is in <code>data/geo/</code>. The full 70 MB download is not kept in the repository.</p>
     <p>Both raw files are kept unchanged in <code>data/raw/</code> in the repository, with the retrieval date in the file name.</p>`;
 
   $('#howRules').innerHTML = `
@@ -23,6 +25,7 @@ window.renderHowTo = function ({ S, O, R, fmt, day, esc, andList, pct, plural, l
       <li><b>Local restrictions.</b> A row is kept when <code>level_of_government</code> is “Local” and <code>status</code> is “Passed” or “Signed/Enacted”. That gives ${fmt(R.total)} of ${fmt(R.localRows)} local rows.</li>
       <li><b>Policy type.</b> The download has no single type column, only a list of mechanisms per policy. Each policy is filed under the strongest action in its list: ban, then moratorium, then zoning and other rules. A row tagged both ban and moratorium counts as a moratorium if it lists an end date. ${fmt(R.mixed)} policies carry more than one kind of mechanism.</li>
       <li><b>Expired.</b> A moratorium counts as expired when its listed end date is before ${day(S.asOf)}, the retrieval date. A moratorium with no end date is treated as still in force.</li>
+      ${K ? `<li><b>Section 3.</b> A “proposal” is any FracTracker project that is not yet an existing facility (${fmt(K.proposals)} rows with a usable date). The ${fmt(R.total)} policies are grouped into ${fmt(K.places)} places. A town action is measured from the town’s GeoNames coordinates (${fmt(K.locatedTown)} places); a county action, or a town that could not be found, from the centre of the county (${fmt(K.locatedCounty)}). A place is “linked” when a proposal within ${K.nearMiles} miles was logged before the place’s first restriction.</li>` : ''}
       <li><b>Placement.</b> ${fmt(R.countyLevel)} policies were passed by a county and ${fmt(R.townLevel)} by a town, city or township. Town actions are drawn on the county that contains them. A county takes the colour of its strongest action.</li>
     </ul>`;
 
@@ -54,6 +57,7 @@ window.renderHowTo = function ({ S, O, R, fmt, day, esc, andList, pct, plural, l
     <ul>
       <li><code>scripts/build.mjs</code> (Node) reads the two raw CSVs and writes every file the site uses: the map data, the two chart CSVs, the cleaned tables and <code>stats.json</code>. Headlines, summary boxes, tables and this page read their numbers from <code>stats.json</code>, so no figure is typed into the HTML.</li>
       <li><code>scripts/verify.py</code> (Python, standard library only) recomputes the same figures from the raw CSVs with separate code and compares them with what the build wrote, including the two chart files. It also re-adds the map data to confirm the tables match the dots and counties. It exits with an error on any mismatch.</li>
+      <li><code>scripts/build_backlash.mjs</code> produces section 3, and <code>scripts/verify_backlash.py</code> recomputes its distances, links, waits and the full town comparison from the raw files in separate code.</li>
       <li>Two spot checks against the instructor’s published atlas, which uses the same sources and rules: it also reports ${fmt(O.total)} operating sites and ${fmt(R.total)} local policies, and its Virginia example (${fmt(O.top[0].facilities)} sites, ${fmt(O.top[0].withMw)} with a reported capacity, about ${fmt(O.top[0].mw, 0)} MW) matches this build.</li>
       <li>The Datawrapper and Flourish charts were each made from a CSV written by the build, <code>data/charts/policies_per_year.csv</code> and <code>data/charts/policies_by_state_type.csv</code>, so they share the map’s definitions.</li>
     </ul>`;
@@ -65,6 +69,7 @@ window.renderHowTo = function ({ S, O, R, fmt, day, esc, andList, pct, plural, l
       <li>Run <code>node scripts/fetch_fractracker.mjs</code>. It downloads the FracTracker sheet as CSV into <code>data/raw/</code> with today’s date.</li>
       <li>Open ${link('https://www.datacenterpolicy.com/database', 'datacenterpolicy.com/database')}, click “Download full dataset (CSV)” and save the file as <code>data/raw/policies_YYYY-MM-DD.csv</code>. This step is manual: the site offers no public download address.</li>
       <li>Point <code>data/snapshot.json</code> at the two new files and set the retrieval date.</li>
+      <li>Only if the town list should be refreshed: download <code>US.zip</code> from GeoNames and run <code>python3 scripts/prepare_geonames.py US.zip</code>.</li>
       <li>Run <code>npm run build</code>, then <code>npm run verify</code>. Read <code>docs/VALIDATION.md</code>: new localities that cannot be placed in a county are listed there and need a line in <code>data/manual/county_overrides.csv</code>.</li>
       <li>Re-upload the two chart CSVs to Datawrapper and Flourish and republish, then commit and push. GitHub Pages serves the new version.</li>
     </ol>

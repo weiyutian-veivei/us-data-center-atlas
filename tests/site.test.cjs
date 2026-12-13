@@ -79,6 +79,21 @@ const SHOTS = process.env.SHOTS;
   ok('charts are embedded (not placeholders)', frames >= 2 && (await n('.pending')) === 0, `${frames} embeds, ${await n('.pending')} placeholders`);
   if (SHOTS) await page.screenshot({ path: SHOTS + '/rs_state.png' });
 
+  // Section 3
+  const BK = JSON.parse(fs.readFileSync('data/site/backlash.json', 'utf8'));
+  await page.click('.tabs a[data-tab=backlash]'); await page.waitForTimeout(400);
+  ok('section 3 opens from its tab', await page.locator('#backlash').isVisible());
+  ok('one line per linked place', (await n('#bkMap .linkline')) === BK.stats.linked, await n('#bkMap .linkline'));
+  ok('linked view hides unlinked places', (await n('#bkMap .place:not(.hide)')) === BK.stats.linked);
+  await page.click('#bkShow [data-v=all]');
+  ok('full view shows every place and proposal', (await n('#bkMap .place:not(.hide)')) === BK.places.filter((p) => p.x !== null).length && (await n('#bkMap .prop:not(.hide)')) === BK.proposals.length);
+  ok('headline carries the linked count', (await txt('#bkTitle')).includes(String(BK.stats.linked)) && (await txt('#bkTitle')).includes(String(BK.stats.placesDated)));
+  await page.locator('#bkPanel [data-place]').first().click(); await page.waitForTimeout(700);
+  ok('clicking a pair shows the proposal and distance', (await txt('#bkPanel')).includes('Nearest earlier proposal') && (await n('#bkMap .linkline.hl')) === 1);
+  ok('band comparison has four rows', (await n('#bkBands .bandrow')) === BK.stats.bands.length);
+  ok('band shares add to 100%', Math.abs(BK.stats.bands.reduce((a, b) => a + b.places, 0) - BK.stats.placesDated) === 0);
+  if (SHOTS) await page.screenshot({ path: SHOTS + '/bk_state.png' });
+
   // Section 4 + links
   await page.goto(BASE + '#howto'); await page.waitForTimeout(400);
   ok('deep link opens section 4', await page.locator('#howto').isVisible());
@@ -94,7 +109,7 @@ const SHOTS = process.env.SHOTS;
   // Phone width and dark mode
   const phone = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
   phone.on('pageerror', (e) => errors.push('phone: ' + String(e).slice(0, 200)));
-  for (const tab of ['operating', 'restrictions', 'howto']) {
+  for (const tab of ['operating', 'restrictions', 'backlash', 'howto']) {
     await phone.goto(BASE + '#' + tab); await phone.waitForTimeout(700);
     const over = await phone.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
     ok(`no sideways scroll on a phone: ${tab}`, over <= 1, `${over}px`);

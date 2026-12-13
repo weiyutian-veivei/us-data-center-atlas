@@ -6,8 +6,8 @@
   "type": "module",
   "scripts": {
     "fetch": "node scripts/fetch_fractracker.mjs",
-    "build": "node scripts/build.mjs",
-    "verify": "python3 scripts/verify.py",
+    "build": "node scripts/build.mjs && node scripts/build_backlash.mjs",
+    "verify": "python3 scripts/verify.py && python3 scripts/verify_backlash.py",
     "serve": "python3 -m http.server 8000"
   },
   "dependencies": {
