@@ -1,0 +1,18 @@
+state_in_source,locality_in_source,county_fips,county_name_expected,corrected_state,reason
+Alabama,"Cullman, City of Cullman",01043,Cullman,,Locality names the city only; the City of Cullman is the seat of Cullman County.
+Alabama,Laurens County,45059,Laurens,South Carolina,Alabama has no Laurens County. The source link is the Laurens County Advertiser (Laurens SC); filed under the wrong state in the database.
+Alaska,Anchorage,02020,Anchorage,,Municipality of Anchorage is its own county-equivalent.
+Colorado,Broomfield,08014,Broomfield,,Consolidated city and county.
+Colorado,Denver,08031,Denver,,Consolidated city and county.
+Georgia,Athens-Clarke County,13059,Clarke,,Consolidated government; the county is Clarke County.
+Georgia,Augusta-Richmond County,13245,Richmond,,Consolidated government; the county is Richmond County.
+Iowa,Dubeque County,19061,Dubuque,,Spelling in the database; the source link is about Dubuque County.
+Lousiana,New Orleans,22071,Orleans,Louisiana,State name misspelled in the database; New Orleans is coextensive with Orleans Parish.
+Maryland,Baltimore City,24510,Baltimore,,Independent city (county-equivalent).
+Minnesota,"North Mankato, Nicolett County",27103,Nicollet,,Spelling in the database (Nicollet County).
+Ohio,"Washington, Mongtomery County",39113,Montgomery,,Spelling in the database (Montgomery County).
+Vermont,"Royalton, Winsdor County",50027,Windsor,,Spelling in the database (Windsor County).
+Virginia,Chesapeake,51550,Chesapeake,,Independent city (county-equivalent).
+Virginia,Fredericksburg,51630,Fredericksburg,,Independent city (county-equivalent).
+Virginia,Harrisonburg,51660,Harrisonburg,,Independent city (county-equivalent).
+Virginia,Virginia Beach,51810,Virginia Beach,,Independent city (county-equivalent).

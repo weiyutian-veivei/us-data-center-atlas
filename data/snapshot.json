@@ -1,0 +1,18 @@
+{
+  "retrieved": "2026-12-13",
+  "fractracker": {
+    "file": "data/raw/fractracker_2026-12-13.csv",
+    "source": "https://docs.google.com/spreadsheets/d/1JJ6kcVo-NjlAYtznwHOki2DVl4WWV6lhy-eXhFCdKKU/edit?gid=386766486",
+    "tab": "FracTracker Data Centers",
+    "how": "CSV export of the tab (scripts/fetch_fractracker.mjs)"
+  },
+  "policies": {
+    "file": "data/raw/policies_2026-12-13.csv",
+    "source": "https://www.datacenterpolicy.com/database",
+    "how": "\"Download full dataset (CSV)\" button on the database page (manual; the site has no public download URL)"
+  },
+  "basemap": {
+    "file": "data/geo/us-counties-10m.json",
+    "source": "us-atlas 3 (U.S. Census Bureau cartographic boundaries), counties-10m.json"
+  }
+}

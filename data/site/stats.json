@@ -1,0 +1,1649 @@
+{
+ "asOf": "2026-12-13",
+ "snapshot": {
+  "retrieved": "2026-12-13",
+  "fractracker": {
+   "file": "data/raw/fractracker_2026-12-13.csv",
+   "source": "https://docs.google.com/spreadsheets/d/1JJ6kcVo-NjlAYtznwHOki2DVl4WWV6lhy-eXhFCdKKU/edit?gid=386766486",
+   "tab": "FracTracker Data Centers",
+   "how": "CSV export of the tab (scripts/fetch_fractracker.mjs)"
+  },
+  "policies": {
+   "file": "data/raw/policies_2026-12-13.csv",
+   "source": "https://www.datacenterpolicy.com/database",
+   "how": "\"Download full dataset (CSV)\" button on the database page (manual; the site has no public download URL)"
+  },
+  "basemap": {
+   "file": "data/geo/us-counties-10m.json",
+   "source": "us-atlas 3 (U.S. Census Bureau cartographic boundaries), counties-10m.json"
+  }
+ },
+ "typeLabel": {
+  "ban": "Ban",
+  "moratorium": "Moratorium",
+  "zoning": "Zoning & other rules"
+ },
+ "operating": {
+  "total": 536,
+  "allRows": 1733,
+  "states": 36,
+  "statesWithNone": [
+   "Connecticut",
+   "Delaware",
+   "District of Columbia",
+   "Florida",
+   "Hawaii",
+   "Idaho",
+   "Kansas",
+   "Maine",
+   "Montana",
+   "Rhode Island",
+   "South Dakota",
+   "Utah",
+   "Vermont",
+   "West Virginia",
+   "Wyoming"
+  ],
+  "statesWithOne": [
+   "Alaska",
+   "Louisiana",
+   "Michigan",
+   "Mississippi",
+   "New Hampshire"
+  ],
+  "pushback": 11,
+  "pushbackUnknown": 525,
+  "uncertain": 7,
+  "hyperMega": 53,
+  "sizeUnknown": 315,
+  "bySize": {
+   "hyperscale": 46,
+   "unknown": 315,
+   "small": 86,
+   "medium": 68,
+   "large": 14,
+   "mega": 7
+  },
+  "withMw": 189,
+  "mw": 15308.6,
+  "mwRange": 19,
+  "mwNone": 328,
+  "top": [
+   {
+    "name": "Virginia",
+    "abbr": "VA",
+    "facilities": 180,
+    "withMw": 12,
+    "mw": 942.7
+   },
+   {
+    "name": "Georgia",
+    "abbr": "GA",
+    "facilities": 85,
+    "withMw": 62,
+    "mw": 3266.5
+   },
+   {
+    "name": "Texas",
+    "abbr": "TX",
+    "facilities": 64,
+    "withMw": 26,
+    "mw": 3940.6
+   }
+  ],
+  "createdByMonth": [
+   {
+    "month": "2024-04",
+    "n": 148
+   },
+   {
+    "month": "2025-08",
+    "n": 116
+   },
+   {
+    "month": "2025-10",
+    "n": 76
+   }
+  ],
+  "latestRecord": "2026-10-27"
+ },
+ "operatingStates": [
+  {
+   "abbr": "AL",
+   "name": "Alabama",
+   "facilities": 4,
+   "hyperMega": 1,
+   "withMw": 0,
+   "mw": 0,
+   "pushback": 0,
+   "topOperator": {
+    "name": "Google",
+    "n": 1
+   }
+  },
+  {
+   "abbr": "AK",
+   "name": "Alaska",
+   "facilities": 1,
+   "hyperMega": 1,
+   "withMw": 1,
+   "mw": 120,
+   "pushback": 0,
+   "topOperator": {
+    "name": "Far North Digital, LLC",
+    "n": 1
+   }
+  },
+  {
+   "abbr": "AZ",
+   "name": "Arizona",
+   "facilities": 9,
+   "hyperMega": 3,
+   "withMw": 8,
+   "mw": 562,
+   "pushback": 0,
+   "topOperator": {
+    "name": "QTS Data Centers",
+    "n": 2
+   }
+  },
+  {
+   "abbr": "AR",
+   "name": "Arkansas",
+   "facilities": 2,
+   "hyperMega": 0,
+   "withMw": 0,
+   "mw": 0,
+   "pushback": 0,
+   "topOperator": {
+    "name": "Windstream",
+    "n": 1
+   }
+  },
+  {
+   "abbr": "CA",
+   "name": "California",
+   "facilities": 9,
+   "hyperMega": 0,
+   "withMw": 3,
+   "mw": 95,
+   "pushback": 0,
+   "topOperator": {
+    "name": "EdgeConnex",
+    "n": 2
+   }
+  },
+  {
+   "abbr": "CO",
+   "name": "Colorado",
+   "facilities": 4,
+   "hyperMega": 0,
+   "withMw": 2,
+   "mw": 5,
+   "pushback": 0,
+   "topOperator": {
+    "name": "CoreSite",
+    "n": 2
+   }
+  },
+  {
+   "abbr": "CT",
+   "name": "Connecticut",
+   "facilities": 0,
+   "hyperMega": 0,
+   "withMw": 0,
+   "mw": 0,
+   "pushback": 0,
+   "topOperator": null
+  },
+  {
+   "abbr": "DE",
+   "name": "Delaware",
+   "facilities": 0,
+   "hyperMega": 0,
+   "withMw": 0,
+   "mw": 0,
+   "pushback": 0,
+   "topOperator": null
+  },
+  {
+   "abbr": "DC",
+   "name": "District of Columbia",
+   "facilities": 0,
+   "hyperMega": 0,
+   "withMw": 0,
+   "mw": 0,
+   "pushback": 0,
+   "topOperator": null
+  },
+  {
+   "abbr": "FL",
+   "name": "Florida",
+   "facilities": 0,
+   "hyperMega": 0,
+   "withMw": 0,
+   "mw": 0,
+   "pushback": 0,
+   "topOperator": null
+  },
+  {
+   "abbr": "GA",
+   "name": "Georgia",
+   "facilities": 85,
+   "hyperMega": 14,
+   "withMw": 62,
+   "mw": 3266.5,
+   "pushback": 1,
+   "topOperator": {
+    "name": "QTS Data Centers",
+    "n": 6
+   }
+  },
+  {
+   "abbr": "HI",
+   "name": "Hawaii",
+   "facilities": 0,
+   "hyperMega": 0,
+   "withMw": 0,
+   "mw": 0,
+   "pushback": 0,
+   "topOperator": null
+  },
+  {
+   "abbr": "ID",
+   "name": "Idaho",
+   "facilities": 0,
+   "hyperMega": 0,
+   "withMw": 0,
+   "mw": 0,
+   "pushback": 0,
+   "topOperator": null
+  },
+  {
+   "abbr": "IL",
+   "name": "Illinois",
+   "facilities": 5,
+   "hyperMega": 1,
+   "withMw": 3,
+   "mw": 89,
+   "pushback": 0,
+   "topOperator": {
+    "name": "Aligned Data Centers",
+    "n": 1
+   }
+  },
+  {
+   "abbr": "IN",
+   "name": "Indiana",
+   "facilities": 7,
+   "hyperMega": 1,
+   "withMw": 2,
+   "mw": 2204.4,
+   "pushback": 0,
+   "topOperator": {
+    "name": "Amazon",
+    "n": 1
+   }
+  },
+  {
+   "abbr": "IA",
+   "name": "Iowa",
+   "facilities": 5,
+   "hyperMega": 0,
+   "withMw": 0,
+   "mw": 0,
+   "pushback": 0,
+   "topOperator": {
+    "name": "Microsoft",
+    "n": 3
+   }
+  },
+  {
+   "abbr": "KS",
+   "name": "Kansas",
+   "facilities": 0,
+   "hyperMega": 0,
+   "withMw": 0,
+   "mw": 0,
+   "pushback": 0,
+   "topOperator": null
+  },
+  {
+   "abbr": "KY",
+   "name": "Kentucky",
+   "facilities": 2,
+   "hyperMega": 0,
+   "withMw": 1,
+   "mw": 25,
+   "pushback": 0,
+   "topOperator": null
+  },
+  {
+   "abbr": "LA",
+   "name": "Louisiana",
+   "facilities": 1,
+   "hyperMega": 0,
+   "withMw": 0,
+   "mw": 0,
+   "pushback": 0,
+   "topOperator": null
+  },
+  {
+   "abbr": "ME",
+   "name": "Maine",
+   "facilities": 0,
+   "hyperMega": 0,
+   "withMw": 0,
+   "mw": 0,
+   "pushback": 0,
+   "topOperator": null
+  },
+  {
+   "abbr": "MD",
+   "name": "Maryland",
+   "facilities": 3,
+   "hyperMega": 0,
+   "withMw": 2,
+   "mw": 3,
+   "pushback": 0,
+   "topOperator": null
+  },
+  {
+   "abbr": "MA",
+   "name": "Massachusetts",
+   "facilities": 2,
+   "hyperMega": 0,
+   "withMw": 2,
+   "mw": 33,
+   "pushback": 0,
+   "topOperator": null
+  },
+  {
+   "abbr": "MI",
+   "name": "Michigan",
+   "facilities": 1,
+   "hyperMega": 1,
+   "withMw": 1,
+   "mw": 30,
+   "pushback": 0,
+   "topOperator": null
+  },
+  {
+   "abbr": "MN",
+   "name": "Minnesota",
+   "facilities": 2,
+   "hyperMega": 0,
+   "withMw": 2,
+   "mw": 15,
+   "pushback": 0,
+   "topOperator": {
+    "name": "DataBank",
+    "n": 1
+   }
+  },
+  {
+   "abbr": "MS",
+   "name": "Mississippi",
+   "facilities": 1,
+   "hyperMega": 1,
+   "withMw": 0,
+   "mw": 0,
+   "pushback": 0,
+   "topOperator": {
+    "name": "Amazon",
+    "n": 1
+   }
+  },
+  {
+   "abbr": "MO",
+   "name": "Missouri",
+   "facilities": 5,
+   "hyperMega": 0,
+   "withMw": 0,
+   "mw": 0,
+   "pushback": 0,
+   "topOperator": {
+    "name": "Meta",
+    "n": 1
+   }
+  },
+  {
+   "abbr": "MT",
+   "name": "Montana",
+   "facilities": 0,
+   "hyperMega": 0,
+   "withMw": 0,
+   "mw": 0,
+   "pushback": 0,
+   "topOperator": null
+  },
+  {
+   "abbr": "NE",
+   "name": "Nebraska",
+   "facilities": 6,
+   "hyperMega": 1,
+   "withMw": 1,
+   "mw": 17,
+   "pushback": 0,
+   "topOperator": {
+    "name": "Meta",
+    "n": 1
+   }
+  },
+  {
+   "abbr": "NV",
+   "name": "Nevada",
+   "facilities": 4,
+   "hyperMega": 2,
+   "withMw": 3,
+   "mw": 597,
+   "pushback": 0,
+   "topOperator": {
+    "name": "Switch",
+    "n": 1
+   }
+  },
+  {
+   "abbr": "NH",
+   "name": "New Hampshire",
+   "facilities": 1,
+   "hyperMega": 0,
+   "withMw": 0,
+   "mw": 0,
+   "pushback": 0,
+   "topOperator": null
+  },
+  {
+   "abbr": "NJ",
+   "name": "New Jersey",
+   "facilities": 5,
+   "hyperMega": 0,
+   "withMw": 2,
+   "mw": 24,
+   "pushback": 1,
+   "topOperator": {
+    "name": "DataVerge",
+    "n": 1
+   }
+  },
+  {
+   "abbr": "NM",
+   "name": "New Mexico",
+   "facilities": 5,
+   "hyperMega": 0,
+   "withMw": 0,
+   "mw": 0,
+   "pushback": 0,
+   "topOperator": null
+  },
+  {
+   "abbr": "NY",
+   "name": "New York",
+   "facilities": 15,
+   "hyperMega": 0,
+   "withMw": 14,
+   "mw": 325,
+   "pushback": 2,
+   "topOperator": {
+    "name": "DataBank",
+    "n": 2
+   }
+  },
+  {
+   "abbr": "NC",
+   "name": "North Carolina",
+   "facilities": 7,
+   "hyperMega": 0,
+   "withMw": 3,
+   "mw": 51,
+   "pushback": 0,
+   "topOperator": {
+    "name": "Crexi",
+    "n": 1
+   }
+  },
+  {
+   "abbr": "ND",
+   "name": "North Dakota",
+   "facilities": 3,
+   "hyperMega": 3,
+   "withMw": 2,
+   "mw": 555,
+   "pushback": 1,
+   "topOperator": {
+    "name": "Critical Data House",
+    "n": 1
+   }
+  },
+  {
+   "abbr": "OH",
+   "name": "Ohio",
+   "facilities": 18,
+   "hyperMega": 4,
+   "withMw": 11,
+   "mw": 1536.6,
+   "pushback": 1,
+   "topOperator": {
+    "name": "Amazon",
+    "n": 2
+   }
+  },
+  {
+   "abbr": "OK",
+   "name": "Oklahoma",
+   "facilities": 5,
+   "hyperMega": 1,
+   "withMw": 1,
+   "mw": 10,
+   "pushback": 0,
+   "topOperator": {
+    "name": "Google",
+    "n": 1
+   }
+  },
+  {
+   "abbr": "OR",
+   "name": "Oregon",
+   "facilities": 9,
+   "hyperMega": 1,
+   "withMw": 3,
+   "mw": 57,
+   "pushback": 0,
+   "topOperator": {
+    "name": "Meta",
+    "n": 1
+   }
+  },
+  {
+   "abbr": "PA",
+   "name": "Pennsylvania",
+   "facilities": 41,
+   "hyperMega": 1,
+   "withMw": 17,
+   "mw": 205.6,
+   "pushback": 1,
+   "topOperator": {
+    "name": "Lumen",
+    "n": 7
+   }
+  },
+  {
+   "abbr": "RI",
+   "name": "Rhode Island",
+   "facilities": 0,
+   "hyperMega": 0,
+   "withMw": 0,
+   "mw": 0,
+   "pushback": 0,
+   "topOperator": null
+  },
+  {
+   "abbr": "SC",
+   "name": "South Carolina",
+   "facilities": 2,
+   "hyperMega": 0,
+   "withMw": 0,
+   "mw": 0,
+   "pushback": 1,
+   "topOperator": null
+  },
+  {
+   "abbr": "SD",
+   "name": "South Dakota",
+   "facilities": 0,
+   "hyperMega": 0,
+   "withMw": 0,
+   "mw": 0,
+   "pushback": 0,
+   "topOperator": null
+  },
+  {
+   "abbr": "TN",
+   "name": "Tennessee",
+   "facilities": 4,
+   "hyperMega": 1,
+   "withMw": 1,
+   "mw": 498,
+   "pushback": 1,
+   "topOperator": {
+    "name": "Google",
+    "n": 1
+   }
+  },
+  {
+   "abbr": "TX",
+   "name": "Texas",
+   "facilities": 64,
+   "hyperMega": 11,
+   "withMw": 26,
+   "mw": 3940.6,
+   "pushback": 2,
+   "topOperator": {
+    "name": "CyrusOne",
+    "n": 5
+   }
+  },
+  {
+   "abbr": "UT",
+   "name": "Utah",
+   "facilities": 0,
+   "hyperMega": 0,
+   "withMw": 0,
+   "mw": 0,
+   "pushback": 0,
+   "topOperator": null
+  },
+  {
+   "abbr": "VT",
+   "name": "Vermont",
+   "facilities": 0,
+   "hyperMega": 0,
+   "withMw": 0,
+   "mw": 0,
+   "pushback": 0,
+   "topOperator": null
+  },
+  {
+   "abbr": "VA",
+   "name": "Virginia",
+   "facilities": 180,
+   "hyperMega": 4,
+   "withMw": 12,
+   "mw": 942.7,
+   "pushback": 0,
+   "topOperator": {
+    "name": "Amazon",
+    "n": 18
+   }
+  },
+  {
+   "abbr": "WA",
+   "name": "Washington",
+   "facilities": 17,
+   "hyperMega": 0,
+   "withMw": 3,
+   "mw": 99.5,
+   "pushback": 0,
+   "topOperator": {
+    "name": "CyrusOne",
+    "n": 1
+   }
+  },
+  {
+   "abbr": "WV",
+   "name": "West Virginia",
+   "facilities": 0,
+   "hyperMega": 0,
+   "withMw": 0,
+   "mw": 0,
+   "pushback": 0,
+   "topOperator": null
+  },
+  {
+   "abbr": "WI",
+   "name": "Wisconsin",
+   "facilities": 2,
+   "hyperMega": 1,
+   "withMw": 1,
+   "mw": 1.6,
+   "pushback": 0,
+   "topOperator": {
+    "name": "Microsoft",
+    "n": 1
+   }
+  },
+  {
+   "abbr": "WY",
+   "name": "Wyoming",
+   "facilities": 0,
+   "hyperMega": 0,
+   "withMw": 0,
+   "mw": 0,
+   "pushback": 0,
+   "topOperator": null
+  }
+ ],
+ "restrictions": {
+  "total": 469,
+  "allRows": 1876,
+  "localRows": 506,
+  "ban": 18,
+  "moratorium": 364,
+  "zoning": 87,
+  "expired": 80,
+  "mixed": 19,
+  "activeMoratoria": 284,
+  "counties": 336,
+  "states": 46,
+  "statesWithNone": [
+   "Delaware",
+   "District of Columbia",
+   "Hawaii",
+   "West Virginia",
+   "Wyoming"
+  ],
+  "townLevel": 260,
+  "countyLevel": 209,
+  "undated": 1,
+  "perYear": [
+   {
+    "year": 2019,
+    "ban": 0,
+    "moratorium": 0,
+    "zoning": 1,
+    "total": 1
+   },
+   {
+    "year": 2020,
+    "ban": 0,
+    "moratorium": 0,
+    "zoning": 1,
+    "total": 1
+   },
+   {
+    "year": 2021,
+    "ban": 0,
+    "moratorium": 0,
+    "zoning": 2,
+    "total": 2
+   },
+   {
+    "year": 2022,
+    "ban": 0,
+    "moratorium": 2,
+    "zoning": 4,
+    "total": 6
+   },
+   {
+    "year": 2023,
+    "ban": 0,
+    "moratorium": 0,
+    "zoning": 7,
+    "total": 7
+   },
+   {
+    "year": 2024,
+    "ban": 0,
+    "moratorium": 0,
+    "zoning": 12,
+    "total": 12
+   },
+   {
+    "year": 2025,
+    "ban": 5,
+    "moratorium": 27,
+    "zoning": 35,
+    "total": 67
+   },
+   {
+    "year": 2026,
+    "ban": 13,
+    "moratorium": 335,
+    "zoning": 24,
+    "total": 372
+   }
+  ],
+  "firstYear": 2019,
+  "lastYear": 2026,
+  "peak": {
+   "year": 2026,
+   "ban": 13,
+   "moratorium": 335,
+   "zoning": 24,
+   "total": 372
+  },
+  "top": [
+   {
+    "name": "North Carolina",
+    "abbr": "NC",
+    "policies": 32
+   },
+   {
+    "name": "Michigan",
+    "abbr": "MI",
+    "policies": 31
+   },
+   {
+    "name": "Ohio",
+    "abbr": "OH",
+    "policies": 31
+   }
+  ],
+  "nonZoningOther": 9,
+  "corrections": [
+   {
+    "id": "78024",
+    "locality": "Cullman, City of Cullman",
+    "stateInSource": "Alabama",
+    "placedIn": "Cullman, Alabama",
+    "reason": "Locality names the city only; the City of Cullman is the seat of Cullman County."
+   },
+   {
+    "id": "78029",
+    "locality": "Laurens County",
+    "stateInSource": "Alabama",
+    "placedIn": "Laurens, South Carolina",
+    "reason": "Alabama has no Laurens County. The source link is the Laurens County Advertiser (Laurens SC); filed under the wrong state in the database."
+   },
+   {
+    "id": "78033",
+    "locality": "Anchorage",
+    "stateInSource": "Alaska",
+    "placedIn": "Anchorage, Alaska",
+    "reason": "Municipality of Anchorage is its own county-equivalent."
+   },
+   {
+    "id": "78059",
+    "locality": "Broomfield",
+    "stateInSource": "Colorado",
+    "placedIn": "Broomfield, Colorado",
+    "reason": "Consolidated city and county."
+   },
+   {
+    "id": "78060",
+    "locality": "Denver",
+    "stateInSource": "Colorado",
+    "placedIn": "Denver, Colorado",
+    "reason": "Consolidated city and county."
+   },
+   {
+    "id": "78089",
+    "locality": "Athens-Clarke County",
+    "stateInSource": "Georgia",
+    "placedIn": "Clarke, Georgia",
+    "reason": "Consolidated government; the county is Clarke County."
+   },
+   {
+    "id": "78092",
+    "locality": "Augusta-Richmond County",
+    "stateInSource": "Georgia",
+    "placedIn": "Richmond, Georgia",
+    "reason": "Consolidated government; the county is Richmond County."
+   },
+   {
+    "id": "78160",
+    "locality": "Dubeque County",
+    "stateInSource": "Iowa",
+    "placedIn": "Dubuque, Iowa",
+    "reason": "Spelling in the database; the source link is about Dubuque County."
+   },
+   {
+    "id": "78193",
+    "locality": "New Orleans",
+    "stateInSource": "Lousiana",
+    "placedIn": "Orleans, Louisiana",
+    "reason": "State name misspelled in the database; New Orleans is coextensive with Orleans Parish."
+   },
+   {
+    "id": "78202",
+    "locality": "Baltimore City",
+    "stateInSource": "Maryland",
+    "placedIn": "Baltimore, Maryland",
+    "reason": "Independent city (county-equivalent)."
+   },
+   {
+    "id": "78259",
+    "locality": "North Mankato, Nicolett County",
+    "stateInSource": "Minnesota",
+    "placedIn": "Nicollet, Minnesota",
+    "reason": "Spelling in the database (Nicollet County)."
+   },
+   {
+    "id": "78362",
+    "locality": "Washington, Mongtomery County",
+    "stateInSource": "Ohio",
+    "placedIn": "Montgomery, Ohio",
+    "reason": "Spelling in the database (Montgomery County)."
+   },
+   {
+    "id": "78438",
+    "locality": "Royalton, Winsdor County",
+    "stateInSource": "Vermont",
+    "placedIn": "Windsor, Vermont",
+    "reason": "Spelling in the database (Windsor County)."
+   },
+   {
+    "id": "78443",
+    "locality": "Chesapeake",
+    "stateInSource": "Virginia",
+    "placedIn": "Chesapeake, Virginia",
+    "reason": "Independent city (county-equivalent)."
+   },
+   {
+    "id": "78455",
+    "locality": "Fredericksburg",
+    "stateInSource": "Virginia",
+    "placedIn": "Fredericksburg, Virginia",
+    "reason": "Independent city (county-equivalent)."
+   },
+   {
+    "id": "78459",
+    "locality": "Harrisonburg",
+    "stateInSource": "Virginia",
+    "placedIn": "Harrisonburg, Virginia",
+    "reason": "Independent city (county-equivalent)."
+   },
+   {
+    "id": "78477",
+    "locality": "Virginia Beach",
+    "stateInSource": "Virginia",
+    "placedIn": "Virginia Beach, Virginia",
+    "reason": "Independent city (county-equivalent)."
+   }
+  ],
+  "multiCounty": 12,
+  "latestRecord": "2026-11-03"
+ },
+ "restrictionStates": [
+  {
+   "abbr": "AL",
+   "name": "Alabama",
+   "policies": 11,
+   "counties": 7,
+   "ban": 0,
+   "moratorium": 10,
+   "zoning": 1,
+   "expired": 2
+  },
+  {
+   "abbr": "AK",
+   "name": "Alaska",
+   "policies": 1,
+   "counties": 1,
+   "ban": 0,
+   "moratorium": 0,
+   "zoning": 1,
+   "expired": 0
+  },
+  {
+   "abbr": "AZ",
+   "name": "Arizona",
+   "policies": 8,
+   "counties": 4,
+   "ban": 0,
+   "moratorium": 0,
+   "zoning": 8,
+   "expired": 0
+  },
+  {
+   "abbr": "AR",
+   "name": "Arkansas",
+   "policies": 5,
+   "counties": 5,
+   "ban": 0,
+   "moratorium": 5,
+   "zoning": 0,
+   "expired": 0
+  },
+  {
+   "abbr": "CA",
+   "name": "California",
+   "policies": 11,
+   "counties": 7,
+   "ban": 1,
+   "moratorium": 10,
+   "zoning": 0,
+   "expired": 7
+  },
+  {
+   "abbr": "CO",
+   "name": "Colorado",
+   "policies": 8,
+   "counties": 8,
+   "ban": 0,
+   "moratorium": 8,
+   "zoning": 0,
+   "expired": 1
+  },
+  {
+   "abbr": "CT",
+   "name": "Connecticut",
+   "policies": 3,
+   "counties": 3,
+   "ban": 0,
+   "moratorium": 3,
+   "zoning": 0,
+   "expired": 1
+  },
+  {
+   "abbr": "DE",
+   "name": "Delaware",
+   "policies": 0,
+   "counties": 0,
+   "ban": 0,
+   "moratorium": 0,
+   "zoning": 0,
+   "expired": 0
+  },
+  {
+   "abbr": "DC",
+   "name": "District of Columbia",
+   "policies": 0,
+   "counties": 0,
+   "ban": 0,
+   "moratorium": 0,
+   "zoning": 0,
+   "expired": 0
+  },
+  {
+   "abbr": "FL",
+   "name": "Florida",
+   "policies": 16,
+   "counties": 13,
+   "ban": 1,
+   "moratorium": 13,
+   "zoning": 2,
+   "expired": 0
+  },
+  {
+   "abbr": "GA",
+   "name": "Georgia",
+   "policies": 21,
+   "counties": 16,
+   "ban": 1,
+   "moratorium": 14,
+   "zoning": 6,
+   "expired": 9
+  },
+  {
+   "abbr": "HI",
+   "name": "Hawaii",
+   "policies": 0,
+   "counties": 0,
+   "ban": 0,
+   "moratorium": 0,
+   "zoning": 0,
+   "expired": 0
+  },
+  {
+   "abbr": "ID",
+   "name": "Idaho",
+   "policies": 2,
+   "counties": 2,
+   "ban": 0,
+   "moratorium": 2,
+   "zoning": 0,
+   "expired": 1
+  },
+  {
+   "abbr": "IL",
+   "name": "Illinois",
+   "policies": 22,
+   "counties": 11,
+   "ban": 0,
+   "moratorium": 7,
+   "zoning": 15,
+   "expired": 4
+  },
+  {
+   "abbr": "IN",
+   "name": "Indiana",
+   "policies": 19,
+   "counties": 16,
+   "ban": 2,
+   "moratorium": 16,
+   "zoning": 1,
+   "expired": 4
+  },
+  {
+   "abbr": "IA",
+   "name": "Iowa",
+   "policies": 6,
+   "counties": 6,
+   "ban": 0,
+   "moratorium": 6,
+   "zoning": 0,
+   "expired": 2
+  },
+  {
+   "abbr": "KS",
+   "name": "Kansas",
+   "policies": 17,
+   "counties": 17,
+   "ban": 0,
+   "moratorium": 17,
+   "zoning": 0,
+   "expired": 4
+  },
+  {
+   "abbr": "KY",
+   "name": "Kentucky",
+   "policies": 12,
+   "counties": 11,
+   "ban": 0,
+   "moratorium": 12,
+   "zoning": 0,
+   "expired": 3
+  },
+  {
+   "abbr": "LA",
+   "name": "Louisiana",
+   "policies": 1,
+   "counties": 1,
+   "ban": 0,
+   "moratorium": 1,
+   "zoning": 0,
+   "expired": 0
+  },
+  {
+   "abbr": "ME",
+   "name": "Maine",
+   "policies": 7,
+   "counties": 5,
+   "ban": 0,
+   "moratorium": 7,
+   "zoning": 0,
+   "expired": 3
+  },
+  {
+   "abbr": "MD",
+   "name": "Maryland",
+   "policies": 10,
+   "counties": 9,
+   "ban": 1,
+   "moratorium": 8,
+   "zoning": 1,
+   "expired": 0
+  },
+  {
+   "abbr": "MA",
+   "name": "Massachusetts",
+   "policies": 4,
+   "counties": 3,
+   "ban": 0,
+   "moratorium": 4,
+   "zoning": 0,
+   "expired": 1
+  },
+  {
+   "abbr": "MI",
+   "name": "Michigan",
+   "policies": 31,
+   "counties": 13,
+   "ban": 1,
+   "moratorium": 26,
+   "zoning": 4,
+   "expired": 11
+  },
+  {
+   "abbr": "MN",
+   "name": "Minnesota",
+   "policies": 9,
+   "counties": 7,
+   "ban": 0,
+   "moratorium": 5,
+   "zoning": 4,
+   "expired": 1
+  },
+  {
+   "abbr": "MS",
+   "name": "Mississippi",
+   "policies": 1,
+   "counties": 1,
+   "ban": 0,
+   "moratorium": 1,
+   "zoning": 0,
+   "expired": 0
+  },
+  {
+   "abbr": "MO",
+   "name": "Missouri",
+   "policies": 9,
+   "counties": 6,
+   "ban": 1,
+   "moratorium": 8,
+   "zoning": 0,
+   "expired": 2
+  },
+  {
+   "abbr": "MT",
+   "name": "Montana",
+   "policies": 1,
+   "counties": 1,
+   "ban": 0,
+   "moratorium": 1,
+   "zoning": 0,
+   "expired": 0
+  },
+  {
+   "abbr": "NE",
+   "name": "Nebraska",
+   "policies": 2,
+   "counties": 2,
+   "ban": 0,
+   "moratorium": 2,
+   "zoning": 0,
+   "expired": 0
+  },
+  {
+   "abbr": "NV",
+   "name": "Nevada",
+   "policies": 2,
+   "counties": 2,
+   "ban": 0,
+   "moratorium": 2,
+   "zoning": 0,
+   "expired": 1
+  },
+  {
+   "abbr": "NH",
+   "name": "New Hampshire",
+   "policies": 1,
+   "counties": 1,
+   "ban": 0,
+   "moratorium": 1,
+   "zoning": 0,
+   "expired": 0
+  },
+  {
+   "abbr": "NJ",
+   "name": "New Jersey",
+   "policies": 5,
+   "counties": 5,
+   "ban": 4,
+   "moratorium": 1,
+   "zoning": 0,
+   "expired": 0
+  },
+  {
+   "abbr": "NM",
+   "name": "New Mexico",
+   "policies": 3,
+   "counties": 3,
+   "ban": 0,
+   "moratorium": 3,
+   "zoning": 0,
+   "expired": 0
+  },
+  {
+   "abbr": "NY",
+   "name": "New York",
+   "policies": 12,
+   "counties": 11,
+   "ban": 0,
+   "moratorium": 11,
+   "zoning": 1,
+   "expired": 1
+  },
+  {
+   "abbr": "NC",
+   "name": "North Carolina",
+   "policies": 32,
+   "counties": 25,
+   "ban": 0,
+   "moratorium": 25,
+   "zoning": 7,
+   "expired": 0
+  },
+  {
+   "abbr": "ND",
+   "name": "North Dakota",
+   "policies": 1,
+   "counties": 1,
+   "ban": 0,
+   "moratorium": 1,
+   "zoning": 0,
+   "expired": 1
+  },
+  {
+   "abbr": "OH",
+   "name": "Ohio",
+   "policies": 31,
+   "counties": 12,
+   "ban": 2,
+   "moratorium": 23,
+   "zoning": 6,
+   "expired": 8
+  },
+  {
+   "abbr": "OK",
+   "name": "Oklahoma",
+   "policies": 9,
+   "counties": 6,
+   "ban": 0,
+   "moratorium": 9,
+   "zoning": 0,
+   "expired": 0
+  },
+  {
+   "abbr": "OR",
+   "name": "Oregon",
+   "policies": 4,
+   "counties": 3,
+   "ban": 0,
+   "moratorium": 4,
+   "zoning": 0,
+   "expired": 1
+  },
+  {
+   "abbr": "PA",
+   "name": "Pennsylvania",
+   "policies": 11,
+   "counties": 7,
+   "ban": 0,
+   "moratorium": 11,
+   "zoning": 0,
+   "expired": 4
+  },
+  {
+   "abbr": "RI",
+   "name": "Rhode Island",
+   "policies": 1,
+   "counties": 1,
+   "ban": 0,
+   "moratorium": 1,
+   "zoning": 0,
+   "expired": 1
+  },
+  {
+   "abbr": "SC",
+   "name": "South Carolina",
+   "policies": 13,
+   "counties": 10,
+   "ban": 0,
+   "moratorium": 8,
+   "zoning": 5,
+   "expired": 2
+  },
+  {
+   "abbr": "SD",
+   "name": "South Dakota",
+   "policies": 2,
+   "counties": 2,
+   "ban": 0,
+   "moratorium": 2,
+   "zoning": 0,
+   "expired": 1
+  },
+  {
+   "abbr": "TN",
+   "name": "Tennessee",
+   "policies": 20,
+   "counties": 15,
+   "ban": 0,
+   "moratorium": 20,
+   "zoning": 0,
+   "expired": 1
+  },
+  {
+   "abbr": "TX",
+   "name": "Texas",
+   "policies": 4,
+   "counties": 3,
+   "ban": 2,
+   "moratorium": 2,
+   "zoning": 0,
+   "expired": 0
+  },
+  {
+   "abbr": "UT",
+   "name": "Utah",
+   "policies": 7,
+   "counties": 6,
+   "ban": 0,
+   "moratorium": 7,
+   "zoning": 0,
+   "expired": 2
+  },
+  {
+   "abbr": "VT",
+   "name": "Vermont",
+   "policies": 1,
+   "counties": 1,
+   "ban": 0,
+   "moratorium": 1,
+   "zoning": 0,
+   "expired": 0
+  },
+  {
+   "abbr": "VA",
+   "name": "Virginia",
+   "policies": 27,
+   "counties": 20,
+   "ban": 2,
+   "moratorium": 1,
+   "zoning": 24,
+   "expired": 0
+  },
+  {
+   "abbr": "WA",
+   "name": "Washington",
+   "policies": 17,
+   "counties": 9,
+   "ban": 0,
+   "moratorium": 17,
+   "zoning": 0,
+   "expired": 1
+  },
+  {
+   "abbr": "WV",
+   "name": "West Virginia",
+   "policies": 0,
+   "counties": 0,
+   "ban": 0,
+   "moratorium": 0,
+   "zoning": 0,
+   "expired": 0
+  },
+  {
+   "abbr": "WI",
+   "name": "Wisconsin",
+   "policies": 29,
+   "counties": 18,
+   "ban": 0,
+   "moratorium": 28,
+   "zoning": 1,
+   "expired": 0
+  },
+  {
+   "abbr": "WY",
+   "name": "Wyoming",
+   "policies": 0,
+   "counties": 0,
+   "ban": 0,
+   "moratorium": 0,
+   "zoning": 0,
+   "expired": 0
+  }
+ ],
+ "checks": [
+  {
+   "dataset": "FracTracker",
+   "check": "Rows in the snapshot",
+   "result": "1733",
+   "detail": ""
+  },
+  {
+   "dataset": "FracTracker",
+   "check": "Rows by status",
+   "result": "Proposed: 779; Operating: 536; Approved/Permitted/Under construction: 182; Cancelled: 80; Suspended: 72; Expanding: 70; Pre-proposal: 14",
+   "detail": ""
+  },
+  {
+   "dataset": "FracTracker",
+   "check": "State codes with stray spaces (trimmed before use)",
+   "result": "2",
+   "detail": "\"CO \", \"PA \""
+  },
+  {
+   "dataset": "FracTracker",
+   "check": "Rows whose state is not a U.S. state or DC",
+   "result": "0",
+   "detail": ""
+  },
+  {
+   "dataset": "FracTracker",
+   "check": "Rows with a missing or malformed date_created",
+   "result": "3",
+   "detail": "Microsoft Licking County Data Center; Microsoft Columbus Data Center; Milam County Data Center"
+  },
+  {
+   "dataset": "FracTracker",
+   "check": "Operating rows (status = \"Operating\")",
+   "result": "536",
+   "detail": ""
+  },
+  {
+   "dataset": "FracTracker",
+   "check": "Operating rows dropped for a missing state or unmappable coordinates",
+   "result": "0",
+   "detail": ""
+  },
+  {
+   "dataset": "FracTracker",
+   "check": "Operating sites with coordinates outside the U.S. bounding box",
+   "result": "0",
+   "detail": ""
+  },
+  {
+   "dataset": "FracTracker",
+   "check": "Coordinates shared by more than one operating site (kept: different facilities at one address)",
+   "result": "5 locations, 14 sites",
+   "detail": "Atlanta / Atlanta ATL13 / Equinix Atlanta AT2 AT3 / FOGO Atlanta; Atlanta AT1 / ATLDC 55 Marietta / Cogent Data Center Atlanta 1; Edged ATL01-1 / Edged ATL01-2 Data Center / Edged ATL01-3; Equinix Atlanta AT1 / Lumen Atlanta 2; Atlanta ATL1a / Atlanta ATL1b"
+  },
+  {
+   "dataset": "FracTracker",
+   "check": "Exact duplicates among operating sites (same name and coordinates)",
+   "result": "0",
+   "detail": ""
+  },
+  {
+   "dataset": "FracTracker",
+   "check": "Operating sites by location confidence",
+   "result": "High: 529; Medium: 5; Low: 2",
+   "detail": ""
+  },
+  {
+   "dataset": "FracTracker",
+   "check": "Operating sites by size class",
+   "result": "Unknown: 315; Small (0-10 MW): 86; Medium (11-50 MW): 68; Hyperscale (100-999 MW): 46; Large (51-99 MW): 14; Mega campus (>1,000 MW): 7",
+   "detail": ""
+  },
+  {
+   "dataset": "FracTracker",
+   "check": "Operating sites by community_pushback value",
+   "result": "Unknown: 523; Yes: 11; (blank): 2",
+   "detail": ""
+  },
+  {
+   "dataset": "FracTracker",
+   "check": "Operating sites by capacity field",
+   "result": "blank: 328; single value: 189; range (excluded from totals): 19",
+   "detail": ""
+  },
+  {
+   "dataset": "Policy Database",
+   "check": "Rows in the snapshot",
+   "result": "1876",
+   "detail": ""
+  },
+  {
+   "dataset": "Policy Database",
+   "check": "Rows by level of government",
+   "result": "State: 1251; Local: 506; Federal: 119",
+   "detail": ""
+  },
+  {
+   "dataset": "Policy Database",
+   "check": "Local rows by status",
+   "result": "Passed: 430; Signed/Enacted: 39; Introduced: 24; Failed: 6; Proposed: 4; Pending: 2; (blank): 1",
+   "detail": ""
+  },
+  {
+   "dataset": "Policy Database",
+   "check": "Duplicate ids",
+   "result": "0",
+   "detail": ""
+  },
+  {
+   "dataset": "Policy Database",
+   "check": "Local rows kept (status Passed or Signed/Enacted)",
+   "result": "469",
+   "detail": ""
+  },
+  {
+   "dataset": "Policy Database",
+   "check": "Kept rows that could not be placed in a county (dropped from the site)",
+   "result": "0",
+   "detail": ""
+  },
+  {
+   "dataset": "Policy Database",
+   "check": "Kept rows placed with a manual correction (data/manual/county_overrides.csv)",
+   "result": "17",
+   "detail": "Cullman, City of Cullman, Alabama → Cullman, Alabama; Laurens County, Alabama → Laurens, South Carolina; Anchorage, Alaska → Anchorage, Alaska; Broomfield, Colorado → Broomfield, Colorado; Denver, Colorado → Denver, Colorado; Athens-Clarke County, Georgia → Clarke, Georgia; Augusta-Richmond County, Georgia → Richmond, Georgia; Dubeque County, Iowa → Dubuque, Iowa; New Orleans, Lousiana → Orleans, Louisiana; Baltimore City, Maryland → Baltimore, Maryland; North Mankato, Nicolett County, Minnesota → Nicollet, Minnesota; Washington, Mongtomery County, Ohio → Montgomery, Ohio; Royalton, Winsdor County, Vermont → Windsor, Vermont; Chesapeake, Virginia → Chesapeake, Virginia; Fredericksburg, Virginia → Fredericksburg, Virginia; Harrisonburg, Virginia → Harrisonburg, Virginia; Virginia Beach, Virginia → Virginia Beach, Virginia"
+  },
+  {
+   "dataset": "Policy Database",
+   "check": "Manual corrections no longer matching any row",
+   "result": "0",
+   "detail": ""
+  },
+  {
+   "dataset": "Policy Database",
+   "check": "Towns listed across several counties (placed in the first county listed)",
+   "result": "12",
+   "detail": "Leeds, Jefferson, St. Clair, Shelby Counties, Alabama → Jefferson; Marana, Pima, Pinal Counties, Arizona → Pima; Atlanta, Fulton, DeKalb Counties, Georgia → Fulton; Aurora, DuPage, Kane, Kendall, Will Counties, Illinois → DuPage; Northville, Oakland, Wayne Counties, Michigan → Oakland; New Albany, Franklin, Licking Counties, Ohio → Franklin; Washington Township, Delaware, Franklin, Union Counties, Ohio → Delaware"
+  },
+  {
+   "dataset": "Policy Database",
+   "check": "Kept rows by type (strongest mechanism)",
+   "result": "Moratorium: 364; Zoning & other rules: 87; Ban: 18",
+   "detail": ""
+  },
+  {
+   "dataset": "Policy Database",
+   "check": "Kept rows by raw key_mechanism value",
+   "result": "Data center moratorium: 313; Moratorium: 40; Land Use, Zoning: 22; Zoning: 18; Ban: 8; Zoning, Land Use: 8; Tax Exemption: 5; Data Center Definition, Zoning: 4; Land Use: 3; Land Use, Zoning, Data Center Definition: 3; Moratorium, Zoning: 3; Noise, Zoning: 3; Zoning/Data center moratorium: 3; Data center ban: 2; Data Center Definition, Zoning, Land Use: 2; Data center moratorium/Data center ban: 2; Land Use, Zoning, Water, Noise: 2; Moratorium, Ban: 2; Noise, Zoning, Land Use: 2; Transmission: 2; Zoning, Ban: 2; Zoning, Land Use, Tax Exemption: 2; Ban, Noise, Water, Energy Planning: 1; Ban, Zoning: 1; Energy Planning, Noise: 1; Land Use, Zoning, Ban: 1; Land Use, Zoning, Moratorium: 1; Land Use, Zoning, Noise, Water, Energy Planning: 1; Land Use, Zoning, Transmission: 1; Land Use, Zoning, Water, Noise, Ban: 1; Moratorium, Transparency: 1; Moratorium, Zoning, Land Use: 1; Noise: 1; Noise, Zoning, Size, Setback: 1; Water, Energy Planning, Air Quality, Decommissioning, Noise, Setback, Renewables, Zoning, Land Use: 1; Zoning, Data Center Definition: 1; Zoning, Setback, Noise, Decommissioning: 1; Zoning, Setback, Water, Renewables, Energy Planning, Air Quality, Size: 1; Zoning, Transparency, Energy Planning, Employment, Utility Rates, Water, Noise, Air Quality: 1; Zoning, Water, Energy Planning: 1",
+   "detail": ""
+  },
+  {
+   "dataset": "Policy Database",
+   "check": "\"Zoning & other rules\" rows with no zoning, land-use or setback mechanism",
+   "result": "9",
+   "detail": "Tax Exemption: 5; Transmission: 2; Energy Planning, Noise: 1; Noise: 1"
+  },
+  {
+   "dataset": "Policy Database",
+   "check": "Kept rows with no valid last_action_date (left out of the per-year chart only)",
+   "result": "1",
+   "detail": "Zoning Text Amendment to the Data Center Opportunity Zone Overlay District (Prince William County, VA)"
+  },
+  {
+   "dataset": "Policy Database",
+   "check": "Kept rows dated after the snapshot date",
+   "result": "0",
+   "detail": ""
+  },
+  {
+   "dataset": "Policy Database",
+   "check": "Moratoria with no listed end date (treated as still in force)",
+   "result": "1",
+   "detail": "Berkeley County, SC"
+  },
+  {
+   "dataset": "Policy Database",
+   "check": "Moratoria whose end date is before their passage date",
+   "result": "3",
+   "detail": "Westover, Shelby County, AL; Clarendon County, SC; Colleton County, SC"
+  },
+  {
+   "dataset": "Policy Database",
+   "check": "Rows tagged both ban and moratorium",
+   "result": "4",
+   "detail": "Groton, New London County, CT: has an end date, counted as a moratorium; Nye County, NV: has an end date, counted as a moratorium; Barberton, Summit County, OH: no end date, counted as a ban; Pleasant Township, Franklin County, OH: no end date, counted as a ban"
+  },
+  {
+   "dataset": "Policy Database",
+   "check": "End dates on policies that are not moratoria",
+   "result": "0",
+   "detail": ""
+  },
+  {
+   "dataset": "Policy Database",
+   "check": "Possible duplicates (same place, name and date)",
+   "result": "0",
+   "detail": ""
+  }
+ ]
+}

@@ -1,0 +1,539 @@
+source_line,facility_name,operator,city,county,state,lat,lon,size_class,mw_as_listed,mw_single_value,location_confidence,community_pushback,date_created
+3,Prudhoe Bay Data Center,"Far North Digital, LLC",Prudhoe Bay,North Slope,AK,70.18478,-148.44,Hyperscale (100-999 MW),120,120,Medium,Unknown,2026-05-20
+6,DC Blox,,Birmingham,Jefferson,AL,33.50051,-86.821,Unknown,,,High,Unknown,2025-08-25
+7,Google Data Center,Google,Bridgeport,Jackson,AL,34.92019,-85.7446,Hyperscale (100-999 MW),,,High,Unknown,2025-07-15
+10,DC Blox,,Huntsville,Madison,AL,34.71003,-86.693,Unknown,,,High,Unknown,2025-08-25
+11,Meta Data Center,Meta,Huntsville,Madison,AL,34.84065,-86.6295,Unknown,,,High,Unknown,2025-08-11
+19,Harrison Data Center,Windstream,Harrison,Boone,AR,36.21472,-93.0786,Small (0-10 MW),,,High,Unknown,2025-05-27
+23,Brightspeed Data Center,,Russellville,Pope,AR,35.27746,-93.1372,Unknown,,,High,Unknown,2025-05-27
+28,H5 Data Center,H5 Data Centers,Chandler,Maricopa,AZ,33.27716,-111.886,Medium (11-50 MW),26,26,High,Unknown,2025-05-28
+35,Apple Data Center,,Mesa,Maricopa,AZ,33.3471,-111.604,Unknown,,,High,Unknown,2025-08-14
+36,Edged Mesa Data Center,Edged,Mesa,Maricopa,AZ,33.335514,-111.64406,Medium (11-50 MW),36,36,High,Unknown,2026-04-15
+41,NTT Data Center,,Mesa,Maricopa,AZ,33.35061,-111.61,Hyperscale (100-999 MW),240,240,High,Unknown,2025-05-28
+43,Aligned Data Center,,Phoenix,Maricopa,AZ,33.65898,-112.111,Hyperscale (100-999 MW),180,180,High,Unknown,2025-05-28
+44,Expedient Data Center,Expedient,Phoenix,Maricopa,AZ,33.56452,-112.112,Medium (11-50 MW),2,2,High,Unknown,2025-05-28
+45,PHX1,,Phoenix,Maricopa,AZ,33.56456,-112.112,Small (0-10 MW),4,4,High,Unknown,2025-09-01
+46,QTS,QTS Data Centers,Phoenix,Maricopa,AZ,33.45193,-112.072,Medium (11-50 MW),32,32,High,Unknown,2025-05-28
+47,QTS Data Center,QTS Data Centers,Phoenix,Maricopa,AZ,33.46237,-111.996,Hyperscale (100-999 MW),42,42,High,Unknown,2025-05-28
+71,ECL,,Mountain View,Santa Clara,CA,37.39589,-122.047,Unknown,,,High,Unknown,2025-08-06
+76,EdgeConneX Edge Data Center,EdgeConnex,Rancho Cordoba,Sacramento,CA,38.59231,-121.277,Small (0-10 MW),3,3,High,Unknown,2025-08-04
+77,NetworkOcean Data Center,NetworkOcean,San Francisco,San Francisco,CA,37.733433,-122.325226,Medium (11-50 MW),20,20,Medium,,2026-10-05
+88,Colovore SJC01,,Santa Clara,Santa Clara,CA,37.37668,-121.953,Unknown,,,High,Unknown,2025-08-03
+89,Colovore SJC02,,Santa Clara,Santa Clara,CA,37.37739,-121.953,Unknown,,,High,Unknown,2025-08-03
+93,EdgeConneX Edge Data Center Santa Clara,EdgeConnex,Santa Clara,Santa Clara,CA,37.36431,-121.959,Unknown,,,High,Unknown,2025-08-04
+94,EdgeCore Data Center,EdgeCore,Santa Clara,Santa Clara,CA,37.38413,-121.965744,Large (51-99 MW),72,72,High,Unknown,2026-01-23
+96,Nautilus Data Technology,,Stockton,San Joaquin,CA,37.96411,-121.369,Unknown,,,High,Unknown,2025-09-25
+97,Cerebras Systems Data Center,,Sunnyvale,Santa Clara,CA,37.38112,-121.993,Unknown,,,High,Unknown,2025-09-25
+106,DEN1,,Centennial,Arapahoe,CO,39.58275,-104.841,Small (0-10 MW),2,2,High,Unknown,2025-09-01
+107,Colorado Springs Data Center,Flexential,Colorado Springs,El Paso,CO,38.99734,-104.792,Small (0-10 MW),3,3,High,Unknown,2025-05-27
+109,CoreSite DE1 Data Center,CoreSite,Denver,Denver,CO,39.74566,-104.99561,Medium (11-50 MW),,,High,Unknown,2025-11-24
+110,CoreSite DE2 Data Center,CoreSite,Denver,Denver,CO,39.745472,-104.97931,Small (0-10 MW),,,High,Unknown,2025-11-24
+137,Alpharetta GA1,365 Data Centers,Alpharetta,Fulton,GA,34.063183,-84.272896,Small (0-10 MW),4,4,High,Unknown,2025-10-16
+138,ATL2,Lincoln Rackhouse,Alpharetta,Fulton,GA,34.057144,-84.273,Medium (11-50 MW),12,12,High,Unknown,2025-10-16
+139,Atlanta-Alpharetta,Flexential,Alpharetta,Fulton,GA,34.086994,-84.25179,Small (0-10 MW),6,6,High,Unknown,2025-10-16
+140,AT&T Data Center,,Alpharetta,Fulton,GA,34.086502,-84.27612,Medium (11-50 MW),11,11,High,Unknown,2026-01-22
+145,American Tower EDC Atlanta,American Tower Corporation,Atlanta,Fulton,GA,33.68953,-84.51075,Small (0-10 MW),1,1,High,Unknown,2025-10-16
+146,ATL1,Lincoln Rackhouse,Atlanta,DeKalb,GA,33.926537,-84.32673,Medium (11-50 MW),15,15,High,Unknown,2025-10-16
+147,ATL2 Colo Data Center,Hivelocity,Atlanta,Fulton,GA,33.761627,-84.39127,Small (0-10 MW),3,3,High,Unknown,2025-10-16
+148,Atlanta,Corespace,Atlanta,Fulton,GA,33.75543,-84.39146,Small (0-10 MW),3,3,High,Unknown,2025-10-16
+149,Atlanta AT1,CoreSite,Atlanta,Fulton,GA,33.75585,-84.39107,Small (0-10 MW),10,10,High,Unknown,2025-10-16
+150,Atlanta ATL12,Digital Realty,Atlanta,Fulton,GA,33.657166,-84.41514,Unknown,,,High,Unknown,2025-10-16
+151,Atlanta ATL13,Digital Realty,Atlanta,Fulton,GA,33.75543,-84.39146,Small (0-10 MW),5,5,High,Unknown,2025-10-16
+152,Atlanta ATL14,Digital Realty,Atlanta,Fulton,GA,33.76157,-84.3915,Small (0-10 MW),4,4,High,Unknown,2025-06-05
+153,Atlanta Metro DC1,QTS Data Centers,Atlanta,Fulton,GA,33.775944,-84.421074,Large (51-99 MW),70,70,High,Unknown,2025-10-16
+154,Atlanta Metro DC2,QTS Data Centers,Atlanta,Fulton,GA,33.77647,-84.41955,Large (51-99 MW),74,74,High,Unknown,2025-10-16
+155,Atlanta Metro DC3,QTS Data Centers,Atlanta,Fulton,GA,33.78121,-84.42252,Unknown,,,High,Unknown,2025-10-16
+156,Atlanta Metro DC4,QTS Data Centers,Atlanta,Fulton,GA,33.784534,-84.42251,Unknown,,,High,Unknown,2025-10-16
+158,ATLDC 55 Marietta,ATLDC,Atlanta,Fulton,GA,33.75585,-84.39107,Unknown,,,High,Unknown,2025-10-16
+159,AT&T Southern Bell Telephone Company Building,AT&T,Atlanta,Fulton,GA,33.7558,-84.3857,Unknown,,,High,Unknown,2025-10-16
+160,Cogent Data Center Atlanta 1,Cogent Communications,Atlanta,Fulton,GA,33.75585,-84.39107,Unknown,,,High,Unknown,2025-10-16
+161,Cogent Data Center Atlanta 2,Cogent Communications,Atlanta,Fulton,GA,33.722496,-84.412796,Unknown,,,High,Unknown,2025-10-16
+162,Colo@ Atlanta Data Center #3,Facility Gateway Corporation,Atlanta,Fulton,GA,33.83952,-84.37284,Small (0-10 MW),3,3,High,Unknown,2025-10-16
+163,Coloblox SMY1 Data Center,Coloblox,Atlanta,Cobb,GA,33.88972,-84.465515,Unknown,,,High,Unknown,2025-10-16
+164,ColoCrossing GA1,ColoCrossing,Atlanta,Fulton,GA,33.755016,-84.389626,Small (0-10 MW),2,2,High,Unknown,2025-10-16
+165,DataBank ATL1 Data Center,DataBank,Atlanta,Fulton,GA,33.775368,-84.387764,Small (0-10 MW),10,10,High,Unknown,2025-10-16
+166,DataBank ATL1 Midtown Atlanta Data Center,Georgia Tech Foundation,Atlanta,Fulton,GA,33.77551,-84.38868,Medium (11-50 MW),14,14,High,Unknown,2025-10-16
+167,DataBank ATL2 Data Center,DataBank,Atlanta,Fulton,GA,33.733864,-84.425735,Small (0-10 MW),4,4,High,Unknown,2025-10-16
+168,DataBank ATL3 Data Center,DataBank,Atlanta,Fulton,GA,33.73448,-84.4265,Small (0-10 MW),6,6,High,Unknown,2025-10-16
+171,EDC ATL01,EdgeConnex,Atlanta,Fulton,GA,33.72936,-84.42015,Small (0-10 MW),2,2,High,Unknown,2025-10-16
+172,EDC ATL02,EdgeConnex,Atlanta,Fulton,GA,33.731815,-84.42362,Medium (11-50 MW),14,14,High,Unknown,2025-10-16
+174,Edged ATL01-1,Edged,Atlanta,Fulton,GA,33.8084,-84.45469,Medium (11-50 MW),27,27,High,Unknown,2025-10-16
+175,Edged ATL01-2 Data Center,Edged,Atlanta,Fulton,GA,33.8084,-84.45469,Hyperscale (100-999 MW),100,100,High,Unknown,2025-10-16
+176,Edged ATL01-3,Edged,Atlanta,Fulton,GA,33.8084,-84.45469,Medium (11-50 MW),42,42,High,Unknown,2025-10-16
+177,Equinix Atlanta AT1,Equinix,Atlanta,Fulton,GA,33.758602,-84.387856,Small (0-10 MW),4,4,High,Unknown,2025-10-16
+178,Equinix Atlanta AT2 AT3,Equinix,Atlanta,Fulton,GA,33.75543,-84.39146,Small (0-10 MW),1,1,High,Unknown,2025-10-16
+179,Equinix Atlanta AT4,Equinix,Atlanta,Cobb,GA,33.895363,-84.453636,Medium (11-50 MW),12,12,High,Unknown,2025-10-16
+180,FOGO Atlanta,FOGO Solutions,Atlanta,Fulton,GA,33.75543,-84.39146,Unknown,,,High,Unknown,2025-10-16
+181,H5 Atlanta,H5 Data Centers,Atlanta,Fulton,GA,33.76513,-84.38366,Small (0-10 MW),8,8,High,Unknown,2025-10-16
+182,Intero Systems,Intero Systems,Atlanta,Clayton,GA,33.61318,-84.44704,Unknown,,,High,Unknown,2025-10-16
+183,Lumen Atlanta 2,Lumen,Atlanta,Fulton,GA,33.758602,-84.387856,Unknown,,,High,Unknown,2025-10-16
+184,Lumen Atlanta 5,Lumen,Atlanta,Fulton,GA,33.728493,-84.41872,Small (0-10 MW),0.4,0.4,High,Unknown,2025-10-16
+185,Lumen Atlanta 6,Lumen,Atlanta,Fulton,GA,33.75479,-84.358734,Unknown,,,High,Unknown,2025-10-16
+186,Lumen Doraville 1,Lumen,Atlanta,Gwinnett,GA,33.90809,-84.236206,Unknown,,,High,Unknown,2025-10-16
+187,Marrietta Data Center,Coloblox,Atlanta,Cobb,GA,33.884117,-84.47229,Unknown,,,High,Unknown,2025-10-16
+190,QTS Atlanta Metro Data Center,,Atlanta,Fulton,GA,33.77595,-84.421074,Hyperscale (100-999 MW),275,275,High,Unknown,2026-03-13
+191,Southern Telecom Atlanta,Southern Telecom,Atlanta,Fulton,GA,33.762527,-84.387886,Small (0-10 MW),1,1,High,Unknown,2025-10-16
+193,Sungard Availability Services Atlanta Data Center,Sunguard,Atlanta,Fulton,GA,33.78344,-84.38862,Unknown,,,High,Unknown,2025-10-16
+196,Windstream Atlanta,Windstream,Atlanta,DeKalb,GA,33.835022,-84.32718,Large (51-99 MW),75,75,High,Unknown,2025-10-16
+204,FOGO Carrollton,FOGO Solutions,Carrollton,Carroll,GA,33.558292,-85.09067,Unknown,,,High,Unknown,2025-10-16
+209,ATL Data Center,ATL Data Centers LLC,College Park,Fulton,GA,33.614918,-84.467186,Small (0-10 MW),6,6,High,Unknown,2025-10-16
+210,Lumen College Park,Lumen,College Park,Fulton,GA,33.63764,-84.458496,Unknown,,,High,Unknown,2025-10-16
+212,Vantage College Parks Data Center Campus,Vantage Data Centers,College Park,Fulton,GA,33.708233,-84.52996,Hyperscale (100-999 MW),105,105,High,Unknown,2025-10-16
+213,JMF IXP Farm Colombus,JMF Solutions,Columbus,Muscogee,GA,32.498444,-84.883575,Medium (11-50 MW),13,13,High,Unknown,2025-10-16
+219,Serverfarm ATL2,Severfarm,Covington,Newton,GA,33.61121,-83.83438,Large (51-99 MW),75,75,High,Unknown,2025-10-16
+221,Core Scientific,Core Scientific,Dalton,Whitfield,GA,34.6883,-84.9408,Large (51-99 MW),195,195,High,Yes,2025-04-18
+222,Core Scientific Dalton 1 & 2 Data Center Campus,Core Scientific,Dalton,Whitfield,GA,34.71316,-84.95143,Hyperscale (100-999 MW),195,195,High,Unknown,2025-10-16
+224,Data center,,Dalton,Whitfield,GA,34.76418,-84.9711,Small (0-10 MW),,,High,Unknown,2025-05-27
+225,Atlanta-Douglasville 1,Flexential,Douglasville,Douglas,GA,33.73072,-84.61699,Medium (11-50 MW),23,23,High,Unknown,2025-10-16
+226,Atlanta-Douglasville 2,Flexential,Douglasville,Douglas,GA,33.730686,-84.61119,Medium (11-50 MW),36,36,High,Unknown,2025-10-16
+227,Douglasville Campus,Microsoft,Douglasville,Douglas,GA,33.73178,-84.61917,Hyperscale (100-999 MW),150,150,High,Unknown,2025-10-16
+230,East Point Campus,Microsoft,East Point,Fulton,GA,33.642456,-84.514824,Medium (11-50 MW),38,38,High,Unknown,2025-10-16
+237,Fairwater 2,Microsoft,Fayetteville,Fayette,GA,33.46006,-84.523994,"Mega campus (>1,000 MW)",615-1100,,High,Unknown,2025-11-26
+259,Atlanta ATL1a,Centersquare,Lithia Springs,Douglas,GA,33.74414,-84.581215,Small (0-10 MW),7,7,High,Unknown,2025-10-16
+260,Atlanta ATL1b,Centersquare,Lithia Springs,Douglas,GA,33.74414,-84.581215,Medium (11-50 MW),18,18,High,Unknown,2025-10-16
+261,DC BLOX Atlanta West Campus,DC BLOX,Lithia Springs,Douglas,GA,33.733944,-84.615234,Hyperscale (100-999 MW),120,120,High,Unknown,2025-10-16
+262,Digital Realty Atlanta ATL11 Data Center,Digital Realty,Lithia Springs,Douglas,GA,33.74681,-84.5797,Unknown,,,High,Unknown,2025-06-05
+263,Lithia Springs Google Data Center,Google,Lithia Springs,Douglas,GA,33.749466,-84.584785,Large (51-99 MW),78,78,High,Unknown,2025-10-16
+265,PWC Lithia Springs,PricewaterhouseCoopers,Lithia Springs,Douglas,GA,33.74222,-84.59638,Unknown,,,High,Unknown,2025-10-16
+268,Switch Atlanta: The Keep Campus,Switch SUPERNAP,Lithia Springs,Douglas,GA,33.756165,-84.59596,Hyperscale (100-999 MW),150,150,High,Unknown,2025-10-16
+269,T5 @ Atlanta III,T5,Lithia Springs,Douglas,GA,33.763447,-84.604774,Hyperscale (100-999 MW),300,300,High,Unknown,2025-10-16
+273,Atlanta AT2,CoreSite,Marietta,Cobb,GA,33.925495,-84.48163,Small (0-10 MW),2,2,High,Unknown,2025-10-16
+281,T5 @ Atlanta IV,T5,Newnan,Coweta,GA,33.49088,-84.66487,Hyperscale (100-999 MW),200,200,High,Unknown,2025-10-16
+282,Atlanta-Norcross,Flexential,Norcross,Gwinnett,GA,33.95475,-84.198616,Small (0-10 MW),2,2,High,Unknown,2025-10-16
+283,Equinix Atlanta AT5,Equinix,Norcross,Gwinnett,GA,33.938904,-84.2272,Unknown,,,High,Unknown,2025-10-16
+286,Palmetto Campus,Microsoft,Palmetto,Fulton,GA,33.52662,-84.636375,Medium (11-50 MW),38,38,High,Unknown,2025-10-16
+294,Cleanspark Sandersville,CleanSpark,Sandersville,Washington,GA,33.003277,-82.837395,Hyperscale (100-999 MW),175,175,High,Unknown,2026-07-14
+296,Smyrna GA2,365 Data Centers,Smyrna,Cobb,GA,33.841206,-84.522415,Small (0-10 MW),4,4,High,Unknown,2025-10-16
+297,Verizon Atlanta,Verizon Communications Inc.,Smyrna,Cobb,GA,33.8291,-84.503174,Small (0-10 MW),1,1,High,Unknown,2025-10-16
+300,Westlake,Vantage Data Centers,South Fulton,Fulton,GA,33.708332,-84.584564,Hyperscale (100-999 MW),113,113,High,Unknown,2025-10-16
+302,Edge Presence,Ubiquity,Statesboro,Bulloch,GA,32.43269,-81.76039,Small (0-10 MW),0.1,0.1,High,Unknown,2025-10-16
+303,ATL1 - Atlanta Data Center,Server Farm Realty,Suwanee,Gwinnett,GA,34.03615,-84.06378,Medium (11-50 MW),12,12,High,Unknown,2025-10-16
+304,Atlanta Suwanee DC1,QTS Data Centers,Suwanee,Gwinnett,GA,34.035347,-84.06126,Medium (11-50 MW),26,26,High,Unknown,2025-10-16
+305,Atlanta Suwanee DC2,QTS Data Centers,Suwanee,Gwinnett,GA,34.03704,-84.05765,Medium (11-50 MW),30,30,High,Unknown,2025-10-16
+306,QTS Suwanee,,Suwanee,Gwinnett,GA,34.03671,-84.06008,Hyperscale (100-999 MW),,,High,Unknown,2026-03-13
+311,Project Rita Campus,Fayette County Development Authority,Tyrone,Fayette,GA,33.517883,-84.57948,Large (51-99 MW),96,96,High,Unknown,2025-10-16
+320,Stream Atlanta West Data Center,Stream Data Centers,Winston,Douglas,GA,33.739944,-84.80678,Hyperscale (100-999 MW),240,240,High,Unknown,2025-10-16
+328,Council Bluffs Google Data Center,Google,Council Bluffs,Pottawattamie,IA,41.22147,-95.864914,Unknown,,,High,Unknown,2025-11-30
+330,Project Osmium,Microsoft,Cumming,Warren,IA,41.49686,-93.7887,Unknown,,,High,Unknown,2025-08-13
+334,Dubuque Data Center,Windstream,Dubuque,Dubuque,IA,42.44434,-90.679,Small (0-10 MW),,,High,Unknown,2025-05-27
+341,Project Alluvion,Microsoft,West Des Moines,Polk,IA,41.51533,-93.7107,Unknown,,,High,Unknown,2025-08-13
+344,Project Mountain,Microsoft,West Des Moines,Dallas,IA,41.53982,-93.8242,Unknown,,,High,Unknown,2025-08-13
+352,US Signal Data Center,,Aurora,DuPage,IL,41.772236,-88.21706,Small (0-10 MW),1.35-6,,High,Unknown,2026-03-04
+357,DKL Meta Data Center,Meta,DeKalb,DeKalb,IL,41.89183,-88.7238,Hyperscale (100-999 MW),,,High,Unknown,2026-06-15
+367,Stream Data Center: Chicago 1,,Elk Grove Village,Cook,IL,42.00269,-87.9518,Medium (11-50 MW),15,15,High,Unknown,2025-06-19
+368,Stream Data Center: Chicago 2,,Elk Grove Village,Cook,IL,41.99923,-87.9578,Medium (11-50 MW),32,32,High,Unknown,2025-06-19
+381,ORD-01 Data Center,Aligned Data Centers,Northlake,Cook,IL,41.91402,-87.9177,Medium (11-50 MW),42,42,High,Unknown,2025-06-19
+391,IND1,,Carmell,Hamilton,IN,39.96264,-86.1456,Small (0-10 MW),4.4,4.4,High,Unknown,2025-09-02
+394,DartPoints Data Center,,Columbus,Bartholomew,IN,39.18256,-85.8968,Unknown,,,High,Unknown,2025-09-18
+403,Digital Crossroad Data Center,,Hammond,Lake,IN,41.70743,-87.5205,Unknown,,,High,Unknown,2025-05-27
+409,Lifeline Data Center,,Indianapolis,Marion,IN,39.77702,-86.0434,Unknown,,,High,Unknown,2025-05-27
+410,Netrality Data Center,,Indianapolis,Marion,IN,39.75977,-86.1723,Unknown,,,High,Unknown,2025-05-27
+412,US Signal Data Center,,Indianapolis,Marion,IN,39.87038,-86.2369,Unknown,,,High,Unknown,2025-05-27
+425,New Carlisle Data Center,Amazon,New Carlisle,St. Joseph,IN,41.68848,-86.4736,"Mega campus (>1,000 MW)",2200,2200,High,Unknown,2025-05-14
+459,Lexington Data center,,Lexington,Fayette,KY,38.04255,-84.4997,Unknown,,,High,Unknown,2025-05-27
+462,Project Sophie,,Murray,Calloway,KY,36.61113,-88.3167,Medium (11-50 MW),25,25,Low,Unknown,2025-08-30
+475,DartPoints Data Center,,Shreveport,Caddo,LA,32.51101,-93.7498,Unknown,,,High,Unknown,2025-09-16
+480,Markely Data Center,,Boston,Suffolk,MA,42.354603,-71.05991,Medium (11-50 MW),30,30,High,Unknown,2026-01-20
+483,Medford Data Center,,Medford,Middlesex,MA,42.40601,-71.0752,Small (0-10 MW),3,3,High,Unknown,2025-09-02
+485,Tidepoint,,Baltimore,Baltimore,MD,39.27421,-76.5911,Small (0-10 MW),2,2,High,Unknown,2025-09-02
+496,BWI1,,Owings Mills,Baltimore,MD,39.42716,-76.8118,Small (0-10 MW),1,1,High,Unknown,2025-09-02
+498,Prosperity Drive Data Center,,Silver Spring,Montgomery,MD,39.05859,-76.9644,Unknown,5-100,,High,Unknown,2025-08-19
+512,Hyperscale Data Michigan Data Center,,Dowagiac,Cass,MI,41.992455,-86.098976,Hyperscale (100-999 MW),30,30,High,Unknown,2025-12-24
+534,DataBank Data Center,DataBank,Eagan,Dakota,MN,44.838566,-93.14581,Small (0-10 MW),5,5,High,Unknown,2026-09-30
+539,Cologix MN3 Minneapolis Data Center,,Minneapolis,Hennepin,MN,44.97139,-93.25459,Small (0-10 MW),10,10,High,Unknown,2026-08-04
+551,Meta Data Kansas City Center,Meta,Kansas City,Platte,MO,39.32488,-94.6011,Unknown,,,High,Unknown,2025-08-21
+572,1831 Chestnut Condominium Data Center,,St. Louis,St. Louis,MO,38.630444,-90.20682,Unknown,,,High,Unknown,2026-06-12
+573,Netrality Data Centers St. Louis- 210 North Tucker,,St. Louis,St. Louis,MO,38.62937,-90.1973,Unknown,,,High,Unknown,2025-09-17
+574,Netrality Data Centers St. Louis - 900 Walnut,,St. Louis,St. Louis,MO,38.62554,-90.1953,Unknown,,,High,Unknown,2025-09-17
+576,TierPoint - St Louis Olive Data Center,,St. Louis,St. Louis,MO,38.62968,-90.1963,Unknown,,,High,Unknown,2025-09-17
+581,Amazon Madison Mega Site,Amazon,Canton,Madison,MS,32.595337,-90.09618,Hyperscale (100-999 MW),341-819,,High,Unknown,2026-01-01
+595,DartPoints Data Center,,Asheville,Buncombe,NC,35.48821,-82.5582,Unknown,,,High,Unknown,2025-09-18
+596,CLT10 Data Center,,Charlotte,Mecklenburg,NC,35.2219,-80.8356,Small (0-10 MW),2,2,High,Unknown,2025-06-20
+599,Facebook Forest City Data Center,,Forest City,Rutherford,NC,35.31632,-81.8251,Unknown,,,High,Unknown,2025-08-09
+605,Crexi Cryptomine,Crexi,High Point,Guilford,NC,35.92155,-80.041664,Small (0-10 MW),9,9,High,Unknown,2026-07-29
+606,T5 Data Center,,Kings Mountain,Cleveland,NC,35.25142,-81.397,Unknown,,,High,Unknown,2025-08-09
+609,"WhiteFiber/ Enovum Data Center, NC-1/ MAD01",,Madison,Rockingham,NC,36.40428,-79.98908,Medium (11-50 MW),40,40,High,Unknown,2026-08-17
+610,Apple Maiden Data Center,,Maiden,Catawba,NC,35.58726,-81.2595,Unknown,,,High,Unknown,2025-08-09
+631,CoreWeave/ Applied Digital,,Jamestown,Stutsman,ND,47.02708,-98.6796,Hyperscale (100-999 MW),100,100,High,Unknown,2025-06-09
+632,Atlas Power,,Williston,Williams,ND,48.1455,-103.77432,Hyperscale (100-999 MW),240-700,,High,Yes,2026-01-15
+633,Project Fighting Pike,Critical Data House,Williston,Williams,ND,48.221992,-103.62824,Hyperscale (100-999 MW),455,455,High,Unknown,2026-01-15
+634,Bellevue Data Center,,Bellevue,Sarpy,NE,41.17724,-95.9248,Unknown,,,High,Unknown,2025-08-14
+637,H5 Data Center,,La Vista,Sarpy,NE,41.180862,-96.08503,Medium (11-50 MW),17,17,High,Unknown,2025-11-14
+639,Lincoln Data Centers,,Lincoln,Lancaster,NE,40.81206,-96.7024,Unknown,,,High,Unknown,2025-08-14
+640,Omaha Data Center,,Omaha,Douglas,NE,41.344105,-96.09118,Hyperscale (100-999 MW),198-474,,High,Unknown,2026-01-01
+641,TierPoint Midlands Data Center,,Papillion,Sarpy,NE,41.13467,-96.0391,Unknown,,,High,Unknown,2025-08-14
+642,Meta Data Center,Meta,Springfield,Sarpy,NE,41.11734,-96.1425,Unknown,,,High,Unknown,2025-08-14
+643,First Light Data Center,,Bedford,Hillsborough,NH,42.928246,-71.46393,Small (0-10 MW),,,High,Unknown,2026-03-19
+646,QTS,,East Windsor,Mercer,NJ,40.275524,-74.5491,Medium (11-50 MW),14,14,High,Yes,2026-03-31
+649,DataVerge,DataVerge,Jersey City,Hudson,NJ,40.726536,-74.03348,Unknown,,,High,Unknown,2025-11-14
+655,GI Partners Data Center,,Nutley,Essex,NJ,40.82151,-74.1342,Unknown,,,High,Unknown,2025-07-25
+657,"Equinix (NY2, NY3, NY4) Data Centers",,Secaucus,Hudson,NJ,40.778534,-74.0711,Large (51-99 MW),,,High,Unknown,2026-09-17
+659,NJFX,,Wall,Monmouth,NJ,40.161446,-74.05334,Small (0-10 MW),10,10,High,Unknown,2025-12-08
+660,bigbyte.cc Corp. Data Center,,Albuquerque,Bernalillo,NM,35.08452,-106.649,Unknown,,,High,Unknown,2025-08-31
+661,Centersquare Albuquerque Data Center,,Albuquerque,Bernalillo,NM,35.0862,-106.652,Unknown,,,High,Unknown,2025-08-31
+662,H5 Data Center,,Albuquerque,Bernalillo,NM,35.08857,-106.652,Unknown,,,High,Unknown,2025-08-31
+663,Hobbs Data Center,,Hobbs,Lea,NM,32.70361,-103.137,Unknown,,,High,Unknown,2025-05-27
+664,Aerospace Data Facility Southwest,,Las Cruces,Doña Ana,NM,32.49551,-106.614,Unknown,,,High,Unknown,2025-08-31
+672,Novva Data Center,,Las Vegas,Clark,NV,36.2705,-115.048,Hyperscale (100-999 MW),100,100,High,Unknown,2025-08-30
+676,Switch Las Vegas CORE campus,Switch,Las Vegas,Clark,NV,36.0603,-115.21189,Hyperscale (100-999 MW),495,495,High,Unknown,2026-01-22
+679,Lumen Technologies mini Data Center,,Reno,Washoe,NV,39.52402,-119.827,Small (0-10 MW),2,2,High,Unknown,2025-09-23
+684,Apple Data Center,,Sparks,Washoe,NV,39.56298,-119.551,Unknown,,,High,Unknown,2025-08-14
+692,DataVerge/ Industry City Data Center,DataVerge,Brooklyn,Kings,NY,40.65775,-74.004974,Small (0-10 MW),10,10,High,Unknown,2025-11-14
+694,H5 Data Centers Buffalo,,Buffalo,Erie,NY,42.88409,-78.875725,Small (0-10 MW),1,1,High,Unknown,2026-03-04
+696,Vulcan Infrastructure and Power Inc (formerly Greenidge Generation Yates County facility),,Dresden,Yates,NY,42.67687,-76.94491,Large (51-99 MW),55,55,High,Yes,2025-11-16
+697,Global AI,,Endicott,Broome,NY,42.104294,-76.04444,Medium (11-50 MW),32,32,High,Unknown,2026-03-04
+701,H5 Data Center,,Lockport,Niagara,NY,43.169827,-78.74797,Medium (11-50 MW),44,44,High,Unknown,2025-11-14
+708,LGA1,DataBank,New York,New York,NY,40.717728,-74.00832,Small (0-10 MW),1,1,High,Unknown,2025-11-14
+709,LGA2,DataBank,New York,New York,NY,40.740993,-74.00215,Small (0-10 MW),1,1,High,Unknown,2025-11-14
+710,Oxford Quantum Circuits Data Center,,New York,New York,NY,40.74102,-74.0021,Unknown,,,High,Unknown,2025-09-19
+711,Telehouse: Chelsea,,New York,New York,NY,40.743084,-74.007866,Small (0-10 MW),4,4,High,Unknown,2025-11-14
+713,BlockFusion aka North East Data Center LLC,,Niagara Falls,Niagara,NY,43.083187,-79.00317,Large (51-99 MW),50,50,High,Unknown,2025-11-17
+715,North Tonawanda Data Center,,North Tonawanda,Niagara,NY,43.06086,-78.85376,Medium (11-50 MW),46,46,High,Yes,2025-11-17
+717,Bloomberg-RDC 8/ Sentinel NY-1,,Orangeburg,Rockland,NY,41.03556,-73.9866,Small (0-10 MW),7,7,High,Unknown,2025-11-14
+718,DataBank LGA3 and LGA4,,Orangeburg,Rockland,NY,41.03986,-73.9899,Medium (11-50 MW),40,40,High,Unknown,2025-05-24
+719,Orangeburg Data Center,,Orangeburg,Rockland,NY,41.0345,-73.9758,Medium (11-50 MW),24,24,High,Unknown,2025-06-09
+721,Telehouse: Teleport,,Staten Island,Richmond,NY,40.60713,-74.174934,Small (0-10 MW),10,10,High,Unknown,2025-11-14
+725,Viking Data Centers,,Akron,Summit,OH,41.050426,-81.4743,Hyperscale (100-999 MW),150-400,,High,Unknown,2026-03-25
+730,Canton Data Center,Ark Data Centers,Canton,Stark,OH,40.8489,-81.4408,Small (0-10 MW),1.5-3,,High,Yes,2026-02-25
+732,H5 Data Center,,Cincinnati,Hamilton,OH,39.10586,-84.5366,Small (0-10 MW),2-6,,High,Unknown,2025-06-05
+733,CLE1,,Cleveland,Cuyahoga,OH,41.42835,-81.574,Small (0-10 MW),5,5,High,Unknown,2025-09-01
+734,CLE2,,Cleveland,Cuyahoga,OH,41.42939,-81.5739,Small (0-10 MW),2,2,High,Unknown,2025-09-01
+737,COL 1 (Cologix) Data Center,,Columbus,Franklin,OH,40.11592,-83.0025,Medium (11-50 MW),30,30,High,Unknown,2025-08-30
+738,COL 2 (Cologix) Data Center,,Columbus,Franklin,OH,40.11582,-83.0025,Medium (11-50 MW),30,30,High,Unknown,2025-08-30
+739,COL 3 (Cologix) Data Center,,Columbus,Franklin,OH,40.11585,-83.0023,Medium (11-50 MW),18,18,High,Unknown,2025-08-30
+740,COL 4 (Cologix) Data Center,,Columbus,Franklin,OH,40.11852,-82.9993,Medium (11-50 MW),33,33,High,Unknown,2025-08-30
+741,Columbus Data Center,Google,Columbus,Franklin,OH,39.85241,-82.9974,Unknown,,,High,Unknown,2025-05-26
+744,CMH2,,Dublin,Franklin,OH,40.09205,-83.1436,Small (0-10 MW),5,5,High,Unknown,2025-09-01
+745,DartPoints Data Center,,Dublin,Franklin,OH,40.09327,-83.1337,Unknown,,,High,Unknown,2025-09-18
+755,Amazon Jeffersonville Data Center,Amazon,Jeffersonville,Fayette,OH,39.62815,-83.57187,"Mega campus (>1,000 MW)",1184,1184,High,Unknown,2025-05-26
+760,Johnstown Data Center (Beech Rd NW),Amazon,Johnstown,Licking,OH,40.09421,-82.7514,Unknown,,,High,Unknown,2025-05-26
+764,CMH3,,Lewis Center,Delaware,OH,40.15455,-83.0143,Small (0-10 MW),7,7,High,Unknown,2025-09-01
+770,Bitdeer Crypto Mine,Bitdeer,Massillon,Stark,OH,40.772533,-81.53784,Hyperscale (100-999 MW),221,221,High,Unknown,2026-06-22
+775,New Albany Meta Data Center/Prometheus,Meta,New Albany,Darke,OH,40.06873,-82.75027,"Mega campus (>1,000 MW)","691-1,400",,High,Unknown,2025-05-26
+785,CMH1,,Upper Arlington,Franklin,OH,40.05789,-83.0785,Small (0-10 MW),1.6,1.6,High,Unknown,2025-09-01
+794,Google Pryor Data Center,Google,Lusta,Mayes,OK,36.240967,-95.33059,Hyperscale (100-999 MW),195-584,,High,Unknown,2026-01-01
+796,Cerebras Systems Data Center,,Oklahoma City,Oklahoma,OK,35.53575,-97.5223,Small (0-10 MW),10,10,High,Unknown,2025-09-25
+797,Valor C3 Data Center,,Oklahoma City,Oklahoma,OK,35.42508,-97.5998,Unknown,,,High,Unknown,2025-05-26
+803,Cherokee Data Center,,Tulsa,Tulsa,OK,36.26277,-95.9097,Unknown,,,High,Unknown,2025-05-21
+804,Tierpoint Data Center,,Tulsa,Tulsa,OK,36.09664,-95.8402,Unknown,,,High,Unknown,2025-05-26
+810,Adobe Data Center,,Hillsboro,Washington,OR,45.550182,-122.93266,Unknown,,,High,Unknown,2026-02-20
+811,Flexential Hillsboro 1,,Hillsboro,Washington,OR,45.55948,-122.938,Medium (11-50 MW),12,12,High,Unknown,2025-09-09
+812,Flexential Hillsboro 2,,Hillsboro,Washington,OR,45.54989,-122.891,Medium (11-50 MW),12–20,,High,Unknown,2025-09-09
+813,Flexential Hillsboro 3,,Hillsboro,Washington,OR,45.55947,-122.938,Medium (11-50 MW),12–20,,High,Unknown,2025-09-09
+814,Flexential Hillsboro 4,,Hillsboro,Washington,OR,45.55543,-122.939,Medium (11-50 MW),12–20,,High,Unknown,2025-09-09
+815,Flexential Hillsboro 5,,Hillsboro,Washington,OR,45.55651,-122.939,Medium (11-50 MW),36,36,High,Unknown,2025-09-09
+817,Portland Edge Data Center (EDC) campus,,Hillsboro,Washington,OR,45.55167,-122.915,Small (0-10 MW),9,9,High,Unknown,2025-08-04
+822,Apple Prineville Data Center,,Prineville,Crook,OR,44.28842,-120.876,Unknown,,,Low,Unknown,2025-08-14
+823,Meta Prineville Data Center,Meta,Prineville,Crook,OR,44.295624,-120.88721,Hyperscale (100-999 MW),,,High,Unknown,2025-12-24
+838,Nautilus crypto mine,,Berwick,Luzerne,PA,41.08303,-76.1527,Medium (11-50 MW),50,50,High,Unknown,2025-05-19
+840,Tierpoint Bethlehem Data Center,Tierpoint,Bethlehem,Northampton,PA,40.67062,-75.37491,Unknown,,,High,Unknown,2025-11-24
+841,Tierpoint Lehigh Valley Data Center,Tierpoint,Bethlehem,Northampton,PA,40.675163,-75.37803,Unknown,,,High,Unknown,2025-11-24
+843,Iron Mountain Data Center,,Boyers,Butler,PA,41.09156,-79.913376,Medium (11-50 MW),16,16,High,Unknown,2025-11-21
+844,Tierpoint Allentown TekPark Data Center,Tierpoint,Breinigsville,Lehigh,PA,40.543934,-75.649666,Unknown,,,High,Unknown,2025-11-24
+849,Flexential Collegeville Data Center,Flexential,Collegeville,Montgomery,PA,40.152084,-75.476875,Small (0-10 MW),7.2,7.2,High,Unknown,2025-11-24
+855,viLogics Ebensburg,viLogics,Ebensburg,Cambria,PA,40.45876,-78.758766,Small (0-10 MW),3,3,High,Unknown,2025-11-21
+860,Ark Pittsburgh Data Center,Ark Data Centers,Freeport,Armstrong,PA,40.752384,-79.63733,Small (0-10 MW),1.5,1.5,High,Unknown,2025-11-21
+870,Keel Infrastructure Scrubgrass,Keel Infrastructure,Kennerdell,Venango,PA,41.26942,-79.81057,Large (51-99 MW),63,63,High,Unknown,2025-11-17
+874,Lumen: Lancaster 1 Data Center,Lumen,Lancaster,Lancaster,PA,40.049385,-76.25195,Unknown,,,High,Unknown,2025-11-21
+878,Northern Data/ Ardent Data Center,Northern Data,McKees Rock,Allegheny,PA,40.43956,-80.1421,Medium (11-50 MW),20,20,High,Unknown,2025-08-11
+888,Upper Burrell Data Center/TECfusions Keystone Connect,TECfusions/TensorWave,New Kensington (Upper Burrell),Westmoreland,PA,40.54624,-79.64745,"Mega campus (>1,000 MW)","12-3,000",,High,Yes,2025-07-24
+889,Tierpoint Valley Forge Data Center,Tierpoint,Norristown,Montgomery,PA,40.1223,-75.42087,Unknown,,,High,Unknown,2025-11-24
+890,365 Data Centers Philadelphia Data Center,365 Data Centers,Philadelphia,Philadelphia,PA,39.962574,-75.16374,Small (0-10 MW),10,10,High,Unknown,2025-11-24
+891,H5 Philadelphia Data Center,H5 Data Centers,Philadelphia,Philadelphia,PA,39.96254,-75.16369,Unknown,,,High,Unknown,2025-11-24
+892,Lumen Philadelphia 1,Lumen,Philadelphia,Philadelphia,PA,39.959843,-75.160965,Unknown,,,High,Unknown,2025-11-24
+893,Lumen Philadelphia 2,Lumen,Philadelphia,Philadelphia,PA,39.951508,-75.15258,Unknown,,,High,Unknown,2025-11-24
+894,Lumen Philadelphia 3,Lumen,Philadelphia,Philadelphia,PA,39.95495,-75.1846,Unknown,,,High,Unknown,2025-11-24
+895,Lumen Philadelphia 4,Lumen,Philadelphia,Philadelphia,PA,39.95055,-75.18009,Unknown,,,High,Unknown,2025-11-24
+896,Netrality Philadelphia Data Center,Netrality,Philadelphia,Philadelphia,PA,39.960106,-75.161545,Unknown,,,High,Unknown,2025-11-24
+897,Philadelphia IBX Data Center,Equinix,Philadelphia,Philadelphia,PA,39.959885,-75.16155,Unknown,,,High,Unknown,2025-11-24
+898,Philadelphia Vanguard Data Center,The Vanguard Group,Philadelphia,Philadelphia,PA,40.116432,-75.00086,Unknown,,,High,Unknown,2025-11-24
+899,Tierpoint Philadelphia Navy Yard Data Center,Tierpoint,Philadelphia,Philadelphia,PA,39.892517,-75.166374,Unknown,,,High,Unknown,2025-11-24
+900,365 Data Centers Philadelphia Data Center,365 Data Centers,Philadephia,Philadelphia,PA,39.956966,-75.19623,Unknown,,,High,Unknown,2025-11-24
+901,Ascent Data,,Pittsburgh,Allegheny,PA,40.49623,-79.866455,Unknown,,,High,Unknown,2025-12-02
+902,Consolidated Communications Pittsburgh Data Center,,Pittsburgh,Allegheny,PA,40.5186,-80.0152,Small (0-10 MW),4,4,High,Unknown,2025-08-04
+903,DataBank Downtown Pittsburgh Campus,DataBank,Pittsburgh,Allegheny,PA,40.451286,-80.00508,Small (0-10 MW),1.9,1.9,High,Unknown,2025-11-21
+904,DataBank Summit Park Campus,DataBank,Pittsburgh,Allegheny,PA,40.45133,-80.1902,Small (0-10 MW),5,5,High,Unknown,2025-08-04
+905,Expedient PIT1,Expedient,Pittsburgh,Allegheny,PA,40.42745,-80.0425,Small (0-10 MW),1.8,1.8,High,Unknown,2025-08-04
+906,Expedient PIT2,Expedient,Pittsburgh,Allegheny,PA,40.45128,-80.0056,Small (0-10 MW),4.2,4.2,High,Unknown,2025-08-04
+907,H5 Pittsburgh,H5 Data Centers,Pittsburgh,Allegheny,PA,40.451946,-79.980896,Unknown,,,High,Unknown,2025-11-21
+908,Lumen: Pittsburgh Data Center 1,Lumen,Pittsburgh,Allegheny,PA,40.45482,-79.98007,Unknown,,,High,Unknown,2025-11-21
+909,Lumen: Pittsurgh Data Center 2,Lumen,Pittsburgh,Allegheny,PA,40.430367,-79.95969,Unknown,,,High,Unknown,2025-11-21
+915,DaSTOR (Reading) Data Center,DaSTOR,Reading,Berks,PA,40.380787,-75.98114,Small (0-10 MW),6,6,High,Unknown,2025-11-24
+916,Direct LTx Cloud Data Center,Directlink Technologies,Reading,Berks,PA,40.381546,-75.98202,Small (0-10 MW),6,6,High,Unknown,2025-11-24
+917,Omega Systems Reading Data Center,Omega,Reading,Berks,PA,40.34144,-76.00547,Unknown,,,High,Unknown,2025-11-24
+925,Centre WISP SCDC1,"Centre WISP Venture Company, LLC",State College,Centre,PA,40.785908,-77.90064,Unknown,,,High,Unknown,2025-11-21
+927,Tarentum (Rockpointe) Data Center,,Tarentum,Allegheny,PA,40.60163,-79.8196,Unknown,,,High,Unknown,2025-08-04
+930,DaSTOR Data Center,DaSTOR,Upper Merion Township,Montgomery,PA,40.08822,-75.339264,Small (0-10 MW),4,4,High,Unknown,2025-11-24
+934,Comcast West Chester Data Center,Comcast,West Chester,Chester,PA,39.9987,-75.5737,Unknown,,,High,Unknown,2025-08-12
+936,Contegix Wyomissing Data Center,Contegix,Wyomissing,Berks,PA,40.354046,-75.98731,Small (0-10 MW),2,2,High,Unknown,2025-11-24
+942,DC Blox,,Greenville,Greenville,SC,34.8071,-82.3455,Unknown,,,High,Yes,2025-08-25
+946,York 1 Data Center,,Rock Hill,York,SC,35.03438,-81.1071,Unknown,,,High,Unknown,2025-05-24
+953,DC Blox,,Chattanooga,Hamilton,TN,35.03158,-85.2973,Unknown,,,High,Unknown,2025-08-25
+956,Google Clarksville Data Center,Google,Clarksville,Montgomery,TN,36.62078,-87.2622,Unknown,,,High,Unknown,2025-05-27
+957,Gallatin Data Center,Meta,Gallatin,Sumner,TN,36.41011,-86.3724,Unknown,,,High,Unknown,2025-08-11
+960,xAI Colossus 1,xAI,Memphis,Shelby,TN,35.05983,-90.1562,Hyperscale (100-999 MW),498,498,High,Yes,2025-07-05
+968,Open AI/ SoftBank Stargate Data Center (Lancium Clean Campus),Microsoft (previously Open AI/Oracle),Abilene,Taylor,TX,32.50204,-99.7907,"Mega campus (>1,000 MW)",1200,1200,High,Unknown,2025-09-26
+970,Centersquare Allen DFW2 Data Center,Centersquare,Allen,Collin,TX,33.09598,-96.6816,Medium (11-50 MW),14,14,High,Unknown,2025-08-05
+971,Experian Allen Data Center,,Allen,Collin,TX,33.08641,-96.6802,Unknown,,,High,Unknown,2025-08-05
+972,AIG Amarillo Data Center,,Amarillo,Potter,TX,35.18739,-101.812,Unknown,,,High,Unknown,2025-08-05
+975,Data Foundry 01,Data Foundry,Austin,Travis,TX,30.1991,-97.7134,Medium (11-50 MW),24,24,High,Unknown,2025-08-05
+976,Giga Texas Datacenter,,Austin,Travis,TX,30.22492,-97.6196,Unknown,,,High,Unknown,2025-08-05
+977,LightEdge/Lumen Data Center (Austin 1),,Austin,Travis,TX,30.214367,-97.71271,Small (0-10 MW),3.2,3.2,High,,2026-10-16
+978,Oracle Austin Data Center,Oracle,Austin,Travis,TX,30.38364,-97.6863,Unknown,,,High,Unknown,2025-08-05
+994,Childress Data Center,IREN,Childress,Childress,TX,34.383278,-100.056885,Hyperscale (100-999 MW),750,750,High,Unknown,2025-08-05
+999,Barber Lake Data Center,Fluidstack/ Cipher,Colorado City,Mitchell,TX,32.396473,-100.91535,Hyperscale (100-999 MW),300,300,High,Unknown,2025-11-28
+1003,Centersquare Dallas/Fort Worth Data Center,,Dallas,Dallas,TX,32.91178,-96.8711,Unknown,,,High,Unknown,2025-08-05
+1005,Cologix Dallas Data Centers,,Dallas,Dallas,TX,32.80122,-96.81958,Unknown,,,High,Unknown,2025-08-05
+1006,Dallas Data Center,,Dallas,Dallas,TX,32.83822,-96.8789,Medium (11-50 MW),12,12,High,Unknown,2025-05-28
+1008,Equinix Data Center,,Dallas,Dallas,TX,32.78737,-96.7944,Unknown,,,High,Unknown,2025-08-05
+1009,Flexential Dallas - Richardson Data Center,,Dallas,Collin,TX,32.99478,-96.7526,Small (0-10 MW),3.75,3.75,High,Unknown,2025-08-05
+1011,TierPoint - Dallas Data Center,,Dallas,Dallas,TX,32.80838,-96.8576,Unknown,,,High,Unknown,2025-08-05
+1012,Denton Data Center,,Denton,Denton,TX,33.21948,-97.2129,Hyperscale (100-999 MW),391,391,High,Unknown,2025-08-05
+1016,Athlon Blockchain Technology,Athlon Blockchain Technology,El Reno,Canadian,TX,35.492172,-97.962364,Small (0-10 MW),,,High,Unknown,2026-09-09
+1024,Centersquare Dallas/Fort Worth Data Center,,Fort Worth,Tarrant,TX,32.83233,-97.0405,Unknown,,,High,Unknown,2025-08-05
+1029,Meta Forth Worth Data Center,Meta,Fort Worth,Tarrant,TX,32.98489,-97.262,Unknown,,,High,Unknown,2025-08-05
+1033,NTT Global Data Centers Americas - Dallas TX1,,Garland,Dallas,TX,32.98221,-96.6574,Unknown,,,High,Unknown,2025-08-05
+1035,Georgetown Data Center,,Georgetown,Williamson,TX,30.60149,-97.6773,Unknown,,,High,Unknown,2025-08-05
+1038,MARA Bitcoin Mining Data Center,Marathon Digital Holdings (MARA),Granbury,Hood,TX,32.341797,-97.731636,Hyperscale (100-999 MW),,,High,Yes,2026-02-05
+1043,CyrusOne LLC - Houston West III Data Center,CyrusOne,Houston,Harris,TX,29.84402,-95.5609,Unknown,,,High,Unknown,2025-08-05
+1053,Edged (DFW01-1) Data Center,Edged,Irving,Dallas,TX,32.817696,-96.91813,Medium (11-50 MW),24,24,High,Unknown,2026-03-14
+1055,QTS-Irving,,Irving,Dallas,TX,32.89704,-96.9832,Hyperscale (100-999 MW),147,147,High,Unknown,2025-08-05
+1058,Houston One Data Center,Element Critical,Katy,Harris,TX,29.803122,-95.75579,Medium (11-50 MW),26,26,High,Unknown,2025-11-26
+1066,Skybox PowerCampus Dallas,,Lancaster,Dallas,TX,32.56777,-96.7739,Hyperscale (100-999 MW),300,300,Medium,Unknown,2025-08-05
+1068,Digital Realty Data Center,,Lewisville,Denton,TX,32.9994,-96.9996,Unknown,,,High,Unknown,2025-08-05
+1081,Chase Tower McAllen Data Center,,McAllen,Hidalgo,TX,26.20193,-98.2316,Small (0-10 MW),1.5-5,,High,Unknown,2025-08-09
+1084,Experian McKinney Data Center,,McKinney,Collin,TX,33.17172,-96.7252,Unknown,,,High,Unknown,2025-08-05
+1086,Colovore Data Center DFW01,,Mesquite,Dallas,TX,32.768143,-96.57164,Medium (11-50 MW),45,45,High,Unknown,2026-09-30
+1107,CoreWeave Plano,,Plano,Collin,TX,33.01469,-96.7651,Medium (11-50 MW),30,30,High,Unknown,2025-08-05
+1108,DataBank Legacy Park Plano Data Center,,Plano,Collin,TX,33.08736,-96.8139,Unknown,,,High,Unknown,2025-08-05
+1109,DFW-04 Data Center,,Plano,Collin,TX,33.00439,-96.6502,Unknown,,,High,Unknown,2025-05-24
+1110,Equinix DA7 Data Center,,Plano,Collin,TX,33.06499,-96.8109,Unknown,,,High,Unknown,2025-08-05
+1111,Evocative DAL6,,Plano,Collin,TX,33.01578,-96.7688,Medium (11-50 MW),12,12,High,Unknown,2025-08-05
+1112,Skybox Atlantic Station,,Plano,Collin,TX,33.00508,-96.7421,Hyperscale (100-999 MW),100,100,High,Unknown,2025-08-05
+1113,Pyote Data Center,,Pyote,Ward,TX,31.52544,-103.117,Hyperscale (100-999 MW),300,300,Medium,Unknown,2025-08-05
+1116,Red Oak Data Center 2,Google,Red Oak,Ellis,TX,32.53665,-96.79767,Unknown,,,High,Unknown,2026-02-24
+1118,Red Oak Google Data Center,Google,Red Oak,Ellis,TX,32.53763,-96.7968,Unknown,,,High,Unknown,2025-05-25
+1119,365 Data Centers - Richardson,,Richardson,Dallas,TX,32.97615,-96.7073,Small (0-10 MW),6.2,6.2,High,Unknown,2025-08-05
+1120,Digital Realty Dallas DFW16,,Richardson,Dallas,TX,32.96619,-96.7159,Small (0-10 MW),6.7,6.7,High,Unknown,2025-08-05
+1122,Digital Realty Dallas DFW28,,Richardson,Dallas,TX,32.96746,-96.7132,Small (0-10 MW),6.8,6.8,High,Unknown,2025-08-05
+1123,Richardson Data Center,,Richardson,Dallas,TX,32.98529,-96.6969,Medium (11-50 MW),24,24,High,Unknown,2025-05-28
+1125,Cornerstone Southwest Data Center,,Roanoke,Denton,TX,33.00576,-97.2459,Unknown,,,High,Unknown,2025-08-05
+1130,Sabey Data Center,,Round Rock,Williamson,TX,30.48796,-97.6468,Unknown,,,High,Unknown,2025-08-05
+1138,Chevron Data Center,,San Antonio,Bexar,TX,29.48045,-98.6963,Unknown,,,High,Unknown,2025-06-24
+1139,Citicorp Data Systems,,San Antonio,Bexar,TX,29.41341,-98.7773,Unknown,,,High,Unknown,2025-08-05
+1141,CyrusOne: SAT1,CyrusOne,San Antonio,Bexar,TX,29.46661,-98.68811,Small (0-10 MW),9,9,High,Unknown,2026-07-21
+1142,CyrusOne: SAT2-SAT3,CyrusOne,San Antonio,Bexar,TX,29.47104,-98.67294,Medium (11-50 MW),36,36,High,Unknown,2026-07-21
+1143,CyrusOne: SAT4,CyrusOne,San Antonio,Bexar,TX,29.471006,-98.67035,Unknown,,,High,Unknown,2026-07-21
+1144,CyrusOne: SAT5-SAT6,CyrusOne,San Antonio,Bexar,TX,29.418684,-98.78819,Medium (11-50 MW),18,18,High,Unknown,2026-07-21
+1145,H5 Data Center,,San Antonio,Bexar,TX,29.42938,-98.4868,Unknown,,,High,Unknown,2025-08-05
+1146,Lowes San Antonio Data Center,,San Antonio,Bexar,TX,29.47334,-98.69,Unknown,,,High,Unknown,2025-08-05
+1150,Microsoft Data Center: SAT46,Microsoft,San Antonio,Bexar,TX,29.41427,-98.8029,Unknown,,,High,Unknown,2025-07-28
+1151,Microsoft San Antonio Data Center,Microsoft,San Antonio,Bexar,TX,29.47843,-98.693,Unknown,,,High,Unknown,2025-08-05
+1153,QTS San Antonio,,San Antonio,Bexar,TX,29.44862,-98.6509,Unknown,,,High,Unknown,2025-08-05
+1155,Stream Data Center,,San Antonio,Bexar,TX,29.47177,-98.6716,Unknown,,,High,Unknown,2025-08-05
+1162,Project Dorothy 1A and 1B,,Silverton,Briscoe,TX,34.39186,-101.315926,Medium (11-50 MW),2-18,,High,Unknown,2025-08-30
+1165,Sugar Land Data Center,,Sugar Land,Fort Bend,TX,29.62003,-95.6306,Unknown,,,High,Unknown,2025-05-27
+1174,Temple Meta Data Center,Meta,Temple,Bell,TX,31.13252,-97.3644,Hyperscale (100-999 MW),152,152,High,Yes,2025-08-14
+1175,Texarkana Data center,,Texarkana,Bowie,TX,33.4248,-94.044,Unknown,,,High,Unknown,2025-05-27
+1188,Rowdy Data Center,,Vernon,Wilbarger,TX,34.08236,-99.1772,Hyperscale (100-999 MW),60-400,,High,Unknown,2025-07-24
+1212,Amazon AWS IAD - Quail Campus,Amazon,Aldie,Loudoun,VA,38.94905,-77.56043,Unknown,,,High,Unknown,2024-04-10
+1214,Allegro South Campus,YONDR JK 2 LLC,ALDIE,Loudoun,VA,38.949844,-77.54914,Unknown,,,High,Unknown,2024-04-10
+1219,ACC5 ACC6 Digital Realty,FOX PROPERTIES LLC,Ashburn,Loudoun,VA,39.020702,-77.46347,Unknown,,,High,Unknown,2024-04-10
+1220,ACC7 Digital Realty,ALSHAIN VENTURES LLC,Ashburn,Loudoun,VA,39.01753,-77.465675,Unknown,,,High,Unknown,2024-04-10
+1222,Aligned Data Center AID01,Aligned Data Centers,Ashburn,Loudoun,VA,39.013935,-77.46997,Unknown,,,High,Unknown,2024-04-10
+1223,Aligned Data Centers - Ashburn IAD-02,Aligned Data Centers,Ashburn,Loudoun,VA,39.010254,-77.474976,Unknown,,,High,Unknown,2024-04-10
+1224,ALIGNED ENERGY DATA CENTERS ASHBURN,Aligned Data Centers,Ashburn,Loudoun,VA,39.01321,-77.47297,Unknown,,,High,Unknown,2024-04-10
+1225,Amazon AWS IAD114 Data Center,BEAUMEADE LC PHASE III LLC,Ashburn,Loudoun,VA,39.03563,-77.450935,Unknown,,,High,Unknown,2024-04-10
+1226,Amazon AWS IAD-169/179,BEAUMEADE DC BUILDING LLC,Ashburn,Loudoun,VA,39.01585,-77.45341,Unknown,,,High,Unknown,2024-04-10
+1227,Amazon AWS IAD50 Data Center,DC 8 9 10 DE LLC,Ashburn,Loudoun,VA,39.02908,-77.45896,Unknown,,,High,Unknown,2024-04-10
+1230,ASH3 DC2,QTS Data Centers,Ashburn,Loudoun,VA,38.998657,-77.47419,Unknown,,,High,Unknown,2024-04-10
+1233,BCORE COPT DC-15,BCORE COPT DC-15 LLC,Ashburn,Loudoun,VA,39.026398,-77.45115,Unknown,,,High,Unknown,2024-04-10
+1234,BEAUMEADE LC PHASE III LLC,BEAUMEADE LC PHASE III LLC,Ashburn,Loudoun,VA,39.03638,-77.44979,Unknown,,,High,Unknown,2024-04-10
+1236,BLUE SLING ACC 9,BLUE SLING ACC 9 LLC,Ashburn,Loudoun,VA,39.01549,-77.46758,Unknown,,,High,Unknown,2024-04-10
+1238,Centersquare Washington DC Data Center,MONTEREY DC ASSETS LLC,Ashburn,Loudoun,VA,39.021942,-77.45329,Unknown,,,High,Unknown,2024-04-10
+1239,CloudHQ LC1 Data Center,CloudHQ,Ashburn,Loudoun,VA,39.01003,-77.46274,Hyperscale (100-999 MW),144,144,High,Unknown,2024-04-10
+1240,CloudHQ LC2,KAVEH VENTURES LLC,Ashburn,Loudoun,VA,39.01214,-77.46291,Unknown,,,High,Unknown,2024-04-10
+1241,CLOUD HQ LC3,LOHRASP VENTURES LLC,Ashburn,Loudoun,VA,39.011154,-77.45961,Unknown,,,High,Unknown,2024-04-10
+1242,Cologix ASH1 Scalelogix Data Center,21673 BEAUMEADE CIRCLE LLC,Ashburn,Loudoun,VA,39.018513,-77.4589,Unknown,,,High,Unknown,2024-04-10
+1246,Databank Data Centers - Intergate.Ashburn Building B,ZCOLO LLC,Ashburn,Loudoun,VA,39.01779,-77.48172,Medium (11-50 MW),40,40,High,Unknown,2024-04-10
+1247,DBT-DATA ASHBURN HOLDING I,NTT GLOBAL DATA CENTERS AMERICAS INC,Ashburn,Loudoun,VA,39.0249,-77.45765,Unknown,,,High,Unknown,2024-04-10
+1249,DIGITAL-GCEAR1 ASHBURN,GI TC DEVIN SHAFRON LLC,Ashburn,Loudoun,VA,39.00286,-77.48192,Unknown,,,High,Unknown,2024-04-10
+1250,DIGITAL REALTY ACC10,BLUE SLING ACC 10 LLC,Ashburn,Loudoun,VA,39.013275,-77.46602,Unknown,,,High,Unknown,2024-04-10
+1251,Digital Realty ACC2,BLUE SLING ACC 2 LLC,Ashburn,Loudoun,VA,39.02134,-77.4583,Unknown,,,High,Unknown,2024-04-10
+1252,Digital Realty IAD13,Digital Realty,Ashburn,Loudoun,VA,39.002693,-77.485344,Unknown,,,High,Unknown,2024-04-10
+1253,Digital Realty Northern Virginia ACC3,QUILL EQUITY LLC,Ashburn,Loudoun,VA,39.019936,-77.45989,Unknown,,,High,Unknown,2024-04-10
+1254,Digital Realty Northern Virginia IAD12,Digital Realty,Ashburn,Loudoun,VA,39.001984,-77.48332,Unknown,,,High,Unknown,2024-04-10
+1255,Digital Realty Northern Virginia IAD14,Digital Realty,Ashburn,Loudoun,VA,39.003296,-77.48721,Unknown,,,High,Unknown,2024-04-10
+1256,Digital Realty Northern Virginia IAD24,DIGITAL LOUDOUN II LLC,Ashburn,Loudoun,VA,39.00466,-77.48497,Unknown,,,High,Unknown,2024-04-10
+1257,Digital Realty Northern Virginia IAD35,Digital Realty,Ashburn,Loudoun,VA,39.000828,-77.4792,Unknown,,,High,Unknown,2024-04-10
+1258,Digital Realty Northern Virginia IAD41,DIGITAL LOUDOUN 3 LLC,Ashburn,Loudoun,VA,39.008408,-77.45795,Unknown,,,High,Unknown,2024-04-10
+1259,DULLES BERRY LC4,,Ashburn,Loudoun,VA,39.00252,-77.47228,Unknown,,,High,Unknown,2024-04-10
+1260,EQUINEX DC13,Equinix,Ashburn,Loudoun,VA,39.012604,-77.475334,Unknown,,,High,Unknown,2024-04-10
+1262,Equinix Data Center,,Ashburn,Loudoun,VA,39.02129,-77.4518,Unknown,,,High,Unknown,2025-05-28
+1263,Equinix DC12 International Business Exchange,Equinix,Ashburn,Loudoun,VA,39.02357,-77.450905,Unknown,,,High,Unknown,2024-04-10
+1264,EQUINIX DC21,Equinix,Ashburn,Loudoun,VA,39.011864,-77.45481,Unknown,,,High,Unknown,2024-04-10
+1265,Equinix DC3 Data Center,Equinix,Ashburn,Loudoun,VA,39.02221,-77.46144,Unknown,,,High,Unknown,2024-04-10
+1266,Filigree Ct Campus,Equinix,Ashburn,Loudoun,VA,39.015854,-77.459885,Unknown,,,High,Unknown,2024-04-10
+1267,H5 Data Center,,Ashburn,Loudoun,VA,39.01393,-77.4516,Medium (11-50 MW),42,42,High,Unknown,2025-05-28
+1268,IAD Round Table Campus,DIGITAL LOUDOUN 3 LLC,Ashburn,Loudoun,VA,39.00663,-77.466194,Unknown,,,High,Unknown,2024-04-10
+1271,PowerHouse/AREP ABX-1,AREP BEAUMEADE LLC,Ashburn,Loudoun,VA,39.01958,-77.45049,Unknown,,,High,Unknown,2024-04-10
+1272,QTS DATA CENTER ASH3-DC1,QTS Data Centers,Ashburn,Loudoun,VA,38.998035,-77.47548,Unknown,,,High,Unknown,2024-04-10
+1273,RAGING WIRE VA1,RAGINGWIRE DATA CENTERS INC,Ashburn,Loudoun,VA,39.02266,-77.45487,Unknown,,,High,Unknown,2024-04-10
+1277,Sabey Data Centers - Intergate.Ashburn Building C,INTERGATE ASHBURN I LLC,Ashburn,Loudoun,VA,39.0147,-77.478455,Unknown,,,High,Unknown,2024-04-10
+1279,STACK NVA04,STACK INFRASTRUCTURE,Ashburn,Loudoun,VA,39.000748,-77.460304,Unknown,,,High,Unknown,2025-08-06
+1281,STACK NVA04,STACK INFRASTRUCTURE,Ashburn,Loudoun,VA,38.999165,-77.460785,Unknown,,,High,Unknown,2025-08-06
+1286,VISA USA INC,VISA USA INC,Ashburn,Loudoun,VA,39.049206,-77.445564,Unknown,,,High,Unknown,2024-04-10
+1292,Pixel Factory,PIXEL FACTORY DEVELOPMENT LLC,Ashland,Hanover,VA,37.69901,-77.43627,Unknown,,,High,Unknown,2024-04-10
+1295,Brush Mountain Blacksburg,BRUSH MOUNTAIN DATA CENTER LLC,Blacksburg,Montgomery,VA,37.203728,-80.4118,Unknown,,,High,Unknown,2024-04-10
+1297,Microsoft Data Center,Microsoft,Boydton,Mecklenburg,VA,36.67847,-78.3752,Unknown,,,High,Unknown,2025-09-16
+1304,Nova Mango Farms Data Center,"NOVA MANGO FARMS LLC
+ C/O CORPORATION SERVICE COMPANY",Bristow,Prince William,VA,38.77619,-77.583405,Unknown,,,High,Unknown,2024-04-10
+1305,or the SES Americom Inc. Data Center,SES AMERICOM INC,Bristow,Prince William,VA,38.78381,-77.57232,Unknown,,,High,Unknown,2024-04-10
+1309,MANUCHEHR VENTURES LLC,MANUCHEHR VENTURES LLC,Buckhall,Prince William,VA,38.715088,-77.49477,Unknown,,,High,Unknown,2024-04-10
+1317,Independence Center I,TFG INDEPENDENCE CENTER I PROPERTY LLC,Chantilly,Fairfax,VA,38.880272,-77.462234,Unknown,,,High,Unknown,2024-04-10
+1318,Lee Road Property,LEE ROAD PROPERTY LLC,Chantilly,Fairfax,VA,38.890537,-77.453674,Unknown,,,High,Unknown,2024-04-10
+1322,AWS IAD61-IAD63 South Riding,Amazon,Chantily,Loudoun,VA,38.916767,-77.4938,Unknown,,,High,Unknown,2024-04-10
+1323,AWS Westfax A,Amazon,Chantily,Fairfax,VA,38.897987,-77.454025,Unknown,,,High,Unknown,2024-04-10
+1324,AWS Westfax B,Amazon,Chantily,Fairfax,VA,38.899593,-77.45344,Unknown,,,High,Unknown,2024-04-10
+1325,CHANTILLY TECHNOLOGY PARTNERS,CHANTILLY TECHNOLOGY PARTNERS LLC,Chantily,Fairfax,VA,38.91007,-77.472694,Unknown,,,High,Unknown,2024-04-10
+1331,Digital Fortress: Richmond,CHIRISA RICHMOND LLC,Chester,Chesterfield,VA,37.36048,-77.32741,Medium (11-50 MW),25,25,High,Unknown,2024-04-10
+1334,Virginia Information Technologies Agency,SLK GLOBAL SOLUTIONS AMERICA,Chester,Chesterfield,VA,37.360416,-77.33178,Unknown,,,High,Unknown,2024-04-10
+1342,Equinix Data Center,Equinix,Culpeper,Culpeper,VA,38.45487,-77.9783,Unknown,,,High,Unknown,2025-06-24
+1344,Swift Culpeper Data Center,,Culpeper,Culpeper,VA,38.45554,-77.98348,Unknown,,,Medium,Unknown,2025-07-18
+1349,Duffield Premier Data Center Site,ONEPARTNER LLC,Duffield,Scott,VA,36.712566,-82.802505,Unknown,,,High,Unknown,2024-04-10
+1351,DIGITAL LOUDOUN IV,DIGITAL LOUDOUN IV LLC,Dulles,Loudoun,VA,39.005142,-77.451195,Unknown,,,High,Unknown,2024-04-10
+1352,Fadeley Campus,Amazon,Dulles,Loudoun,VA,38.948956,-77.52148,Unknown,,,High,Unknown,2024-04-10
+1354,IAD44,Digital Realty,Dulles,Loudoun,VA,38.96118,-77.490524,Unknown,,,High,Unknown,2025-08-06
+1356,SENTINEL ASHBURN II,GI TC LOUDOUN LLC,Dulles,Loudoun,VA,39.000603,-77.43986,Unknown,,,High,Unknown,2024-04-10
+1357,WATERSIDE AWS,WATERSIDE I LLC,Dulles,Loudoun,VA,38.98125,-77.41793,Unknown,,,High,Unknown,2024-04-10
+1360,BIT HOLDINGS FIFTY-FOUR,BIT HOLDINGS FIFTY-FOUR INC,Fairfax,Fairfax,VA,38.860844,-77.39341,Unknown,,,High,Unknown,2024-04-10
+1361,COPT STONECROFT,COPT STONECROFT LLC,Fairfax,Fairfax,VA,38.876263,-77.46178,Unknown,,,High,Unknown,2024-04-10
+1363,Northrop Grumman Systems Corporation,NORTHROP GRUMMAN SYSTEMS CORP,Falls Church,Fairfax,VA,38.92188,-77.20684,Unknown,,,High,Unknown,2024-04-10
+1364,Northrop Grummon Systems Corporation,NORTHROP GRUMMAN SYSTEMS CORP,Falls Church,Fairfax,VA,38.867813,-77.21562,Unknown,,,High,Unknown,2024-04-10
+1388,Vantage Data Center,,Fredericksburg,Stafford,VA,38.39153,-77.46516,Unknown,,,High,Unknown,2025-11-09
+1389,COPT DC 19 LLC,COPT DC 19 LLC,Gainesville,Prince William,VA,38.779423,-77.54248,Unknown,,,High,Unknown,2024-04-10
+1391,Digital Realty Linton Hall data center,PORPOISE VENTURES LLC (Digital Realty Trust),Gainesville,Prince William,VA,38.778057,-77.59468,Unknown,,,High,Unknown,2024-04-10
+1401,Cavalier Innsbrook Data Center,HIGHWOODS PROP,Glen Allen,Henrico,VA,37.660877,-77.57392,Unknown,,,High,Unknown,2024-04-10
+1406,Amazon AWS IAD55,Amazon,Haymarket,Prince William,VA,38.815174,-77.64868,Unknown,,,High,Unknown,2025-07-15
+1407,Amazon AWS IAD - John Marshall Campus,Amazon,Haymarket,Prince William,VA,38.815937,-77.652245,Unknown,,,High,Unknown,2025-07-15
+1408,EdgeConneX Richmond - EDCRIC01,"EdgeConnex, NORTH RUN LH LLC",Henrico,Henrico,VA,37.63892,-77.46779,Unknown,,,High,Unknown,2024-04-10
+1409,Lumen Richmond 2,LEVEL 3 COMMUNICATIONS LLC,Henrico,Henrico,VA,37.623894,-77.50267,Unknown,,,High,Unknown,2024-04-10
+1411,Equinix Washinton (DC97),LDI PROPCO 2 LLC,Herndon,Fairfax,VA,38.96167,-77.37743,Unknown,,,High,Unknown,2024-04-10
+1419,COMPASS DATACENTERS IAD I,COMPASS DATACENTERS IAD I LLC,Leesburg,Loudoun,VA,39.04382,-77.5376,Unknown,,,High,Unknown,2025-08-11
+1425,IAD 01-04,Microsoft,Leesburg,Loudoun,VA,39.067856,-77.56021,Unknown,,,High,Unknown,2024-04-10
+1429,NVA06 Campus,STACK INFRASTRUCTURE,Leesburg,Loudoun,VA,39.082626,-77.56523,Medium (11-50 MW),48,48,High,Unknown,2025-08-06
+1430,NVA06 Campus,STACK INFRASTRUCTURE,Leesburg,Loudoun,VA,39.080227,-77.56473,Medium (11-50 MW),24,24,High,Unknown,2025-08-06
+1449,Amazon AWS - Brewers Spring Road,Amazon,Manassas,Prince William,VA,38.79109,-77.54837,Unknown,,,High,Unknown,2024-04-10
+1451,Amazon AWS IAD11,Amazon,Manassas,Prince William,VA,38.790344,-77.54118,Unknown,,,High,Unknown,2024-04-10
+1452,Amazon AWS IAD14 Data Center,Amazon,Manassas,Prince William,VA,38.789906,-77.54799,Unknown,,,High,Unknown,2024-04-10
+1453,Amazon AWS IAD44 Data Center,Amazon,Manassas,Prince William,VA,38.792156,-77.54833,Unknown,,,High,Unknown,2024-04-10
+1454,Amazon AWS IAD73,DC 12 14 DE LLC (Amazon),Manassas,Prince William,VA,38.778107,-77.558235,Unknown,,,High,Unknown,2024-04-10
+1455,Amazon AWS IAD7- Mason Campus,MANASSAS TECHNOLOGY PARTNERS LLC (Amazon),Manassas,Prince William,VA,38.791252,-77.53829,Unknown,,,High,Unknown,2024-04-10
+1456,Amazon AWS IAD81,COPT DC INNOVATION LLC,Manassas,Prince William,VA,38.74406,-77.529854,Unknown,,,High,Unknown,2024-04-10
+1458,Amazon AWS Tanner Way Campus,Amazon,Manassas,Prince William,VA,38.734943,-77.504524,Unknown,,,High,Unknown,2024-04-10
+1462,CloudHQ Manassas Campus,ABTEEN VENTURES LLC (CloudHQ),Manassas,Prince William,VA,38.716854,-77.49974,Unknown,,,High,Unknown,2024-04-10
+1463,CloudHQ MCC2 Data Center,CloudHQ,Manassas,Prince William,VA,38.72298,-77.49923,Unknown,,,High,Unknown,2024-04-10
+1467,EQUINIX LLC,Equinix,Manassas,Prince William,VA,38.80344,-77.510796,Unknown,,,High,Unknown,2024-04-10
+1471,Iron Mountain Data Center VA-1,,Manassas,Prince William,VA,38.77727,-77.5477,Hyperscale (100-999 MW),280,280,High,Unknown,2025-05-26
+1473,Iron Mountain VA-5,"KH DATA CAPITAL DEVELOPMENT LAND LLC
+ C/O IRON MOUNTAIN GLOBAL REAL ESTATE",Manassas,Prince William,VA,38.7768,-77.54394,Unknown,,,High,Unknown,2024-04-10
+1474,KH Data Capital Development,IRON MOUNTAIN DATA CENTERS VA 4/5 SUBSIDIARY LLC,Manassas,Prince William,VA,38.77393,-77.54234,Unknown,,,High,Unknown,2024-04-10
+1477,MANASSAS NCP LLC,MANASSAS NCP LLC,Manassas,Prince William,VA,38.760582,-77.51869,Unknown,,,High,Unknown,2024-04-10
+1479,MCI COMMUNICATION SERVICES LLC VERIZON GLOBAL REAL ESTATE,MCI COMMUNICATION SERVICES LLC VERIZON GLOBAL REAL ESTATE,Manassas,Prince William,VA,38.80486,-77.51249,Unknown,,,High,Unknown,2024-04-10
+1487,POWERLOFT @ INNOVATION I,POWERLOFT @ INNOVATION I,Manassas,Prince William,VA,38.74736,-77.53177,Unknown,,,High,Unknown,2024-04-10
+1489,QTS Manassas DC 2,QTS Manassas DC 2,Manassas,Prince William,VA,38.752438,-77.513145,Unknown,,,High,Unknown,2024-04-10
+1490,QTS Manassas DC 5,QTS Manassas DC 5,Manassas,Prince William,VA,38.75485,-77.51758,Unknown,,,High,Unknown,2024-04-10
+1494,Stack Infrastructure NVA02A,STACK INFRASTRUCTURE,Manassas,Prince William,VA,38.74435,-77.53293,Unknown,,,High,Unknown,2024-04-10
+1495,Stack Infrastructure NVA02B,STACK INFRASTRUCTURE,Manassas,Prince William,VA,38.743156,-77.53342,Unknown,,,High,Unknown,2024-04-10
+1496,Stack Infrastructure NVA04,STACK INFRASTRUCTURE,Manassas,Prince William,VA,38.74576,-77.53817,Unknown,,,High,Unknown,2024-04-10
+1497,Stack Infrastructure NVA05,STACK INFRASTRUCTURE,Manassas,Prince William,VA,38.748386,-77.521545,Unknown,,,High,Unknown,2024-04-10
+1498,Stack Infrastructure NVA06,STACK INFRASTRUCTURE,Manassas,Prince William,VA,38.747314,-77.51989,Unknown,,,High,Unknown,2024-04-10
+1499,Stack Infrastructure NVA07,STACK INFRASTRUCTURE,Manassas,Prince William,VA,38.746647,-77.51876,Unknown,,,High,Unknown,2024-04-10
+1500,Stack Infrastructure NVA08,STACK INFRASTRUCTURE,Manassas,Prince William,VA,38.746067,-77.51748,Unknown,,,High,Unknown,2024-04-10
+1502,VA6B1 and VA6B2,IRON MOUNTAIN DATA CENTERS LLC,Manassas,Prince William,VA,38.76804,-77.53841,Unknown,,,High,Unknown,2024-04-10
+1507,Roosevelt Building,YOSEMITE DC ASSETS LLC,McLean,Fairfax,VA,38.919983,-77.211754,Unknown,,,High,Unknown,2024-04-10
+1508,Middletown Data Center,MIDDLETOWN DATA CENTER LLC,MIddletown,Frederick,VA,39.01765,-78.29093,Small (0-10 MW),6.7,6.7,High,Unknown,2024-04-10
+1516,EdgeConneX Norfolk,"EdgeConnex, Warehouse 888, Llc",Norfolk,Norfolk,VA,36.86186,-76.235344,Unknown,,,High,Unknown,2024-04-10
+1528,LEMUR PROPERTIES LLC,Digital Realty,Reston,Fairfax,VA,38.948555,-77.32714,Unknown,,,High,Unknown,2024-04-10
+1529,RDC-1807 MICHAEL FARADAY COURT,RDC-1807 MICHAEL FARADAY COURT LLC,Reston,Fairfax,VA,38.948864,-77.32922,Unknown,,,High,Unknown,2024-04-10
+1530,Science Applications International Corp (SAIC),DISCOVERY SQUARE LLC,Reston,Fairfax,VA,38.952652,-77.34998,Unknown,,,High,Unknown,2024-04-10
+1531,SUNRISE TECHNOLOGY PARK,Coresite,Reston,Fairfax,VA,38.950703,-77.36489,Unknown,,,High,Unknown,2024-04-10
+1533,Infotel Systems Data Center,Infotel,Richmond,Henrico,VA,37.61285,-77.47348,Unknown,,,High,Unknown,2024-04-10
+1534,Lumen Richmond 1,LEVEL 3 COMMUNICATIONS LLC,Richmond,Henrico,VA,37.646786,-77.438446,Unknown,,,High,Unknown,2024-04-10
+1535,Richmond Data Center,,Richmond,Henrico,VA,37.60576,-77.4211,Unknown,,,High,Unknown,2025-05-23
+1551,Valo Park,TAMARES 7950 OWNER LLC,Ruther Glen,Fairfax,VA,38.932384,-77.21859,Unknown,,,High,Unknown,2024-04-10
+1554,Bank of America,Bank of America,Sandston,Henrico,VA,37.495663,-77.23808,Unknown,,,High,Unknown,2024-04-10
+1555,Meta Henrico Data Center,Meta,Sandston,Henrico,VA,37.48185,-77.236465,Unknown,,,High,Unknown,2024-04-10
+1556,Meta Richmond Data Center,Meta,Sandston,Henrico,VA,37.47831,-77.22688,Unknown,,,High,Unknown,2024-04-10
+1558,QTS Richmond Data Center (RIC1),QTS Data Centers,Sandston,Henrico,VA,37.489464,-77.24603,Hyperscale (100-999 MW),,,High,Unknown,2024-04-10
+1559,Sandston Data Center Campus,,Sandston,Henrico,VA,37.47669,-77.2329,Hyperscale (100-999 MW),200,200,High,Unknown,2025-05-26
+1564,Amazon AWS IAD - Sutton Bay Campus,Amazon,South Riding,Loudoun,VA,38.91631,-77.47834,Unknown,,,High,Unknown,2024-04-10
+1569,VA 95 BUILDING NINE LP,VA 95 BUILDING NINE LP,Springfield,Fairfax,VA,38.739193,-77.20798,Unknown,,,High,Unknown,2024-04-10
+1576,Aligned Data Centers Ashburn Campus - Building IAD-01,Aligned Data Centers,Sterling,Loudoun,VA,38.993076,-77.43411,Unknown,,,High,Unknown,2025-08-06
+1577,Aligned Data Centers Ashburn Campus - Building IAD-03,Vantage Data Centers VA2 LLC; Ryan Dorsett,Sterling,Loudoun,VA,38.98857,-77.4409,Large (51-99 MW),72,72,High,Unknown,2025-06-19
+1578,Amazon AWS IAD - 21641 Charles View Data Center,Amazon,Sterling,Loudoun,VA,39.017963,-77.43968,Unknown,,,High,Unknown,2024-04-10
+1579,Amazon AWS IAD - 22350 Kipper Drive Data Center,Amazon,Sterling,Loudoun,VA,38.99509,-77.43511,Unknown,,,High,Unknown,2024-04-10
+1580,Amazon AWS IAD - 22370 Kipper Drive Data Center,Amazon,Sterling,Loudoun,VA,38.996964,-77.43581,Unknown,,,High,Unknown,2024-04-10
+1581,Amazon AWS IAD - 22520 Randolph Drive Data Center,FR RANDOLPH DRIVE LLC,Sterling,Loudoun,VA,38.994057,-77.45023,Unknown,,,High,Unknown,2024-04-10
+1582,Amazon AWS IAD - 22745 Relocation Drive Data Center,,Sterling,Loudoun,VA,38.98633,-77.4419,Unknown,,,High,Unknown,2025-06-19
+1583,Amazon AWS IAD - 22760 Pacific Blvd Data Center,,Sterling,Loudoun,VA,38.986732,-77.43558,Unknown,,,High,Unknown,2025-08-07
+1584,Amazon AWS IAD - 22945 International Drive Data Center,Amazon,Sterling,Loudoun,VA,38.98216,-77.42751,Unknown,,,High,Unknown,2024-04-10
+1585,Amazon AWS IAD - 23005 International Drive Data Center,DULLES NCP II LLC,Sterling,Loudoun,VA,38.98,-77.42562,Unknown,,,High,Unknown,2024-04-10
+1586,Amazon AWS IAD - Severn & Squire Campus,ELECTRIC BUILDING LLC,Sterling,Loudoun,VA,39.02153,-77.43476,Unknown,,,High,Unknown,2024-04-10
+1589,C1 NORTHERN VA - STERLING I-III,CyrusOne,Sterling,Loudoun,VA,39.026066,-77.414536,Medium (11-50 MW),48,48,High,Unknown,2024-04-10
+1591,CPUS STERLING LP,CPUS STERLING LP,Sterling,Loudoun,VA,38.987747,-77.410866,Unknown,,,High,Unknown,2024-04-10
+1592,Csquare Northern Virginia Data Center,MEDINA DC 2 ASSETS LLC,Sterling,Loudoun,VA,39.02387,-77.41527,Unknown,,,High,Unknown,2024-04-10
+1593,CyrusOne Northern Virginia Sterling V & VI Data,CyrusOne,Sterling,Loudoun,VA,39.02435,-77.434105,Unknown,,,High,Unknown,2025-08-10
+1594,CYXTERA COLOCATION,MEDINA DC 2 ASSETS LLC,Sterling,Loudoun,VA,39.0248,-77.41234,Unknown,,,High,Unknown,2024-04-10
+1595,CYXTERA DC2 COLOCATION,MEDINA DC 2 ASSETS LLC,Sterling,Loudoun,VA,39.023247,-77.413185,Unknown,,,High,Unknown,2024-04-10
+1596,DATA CENTER BUILDING C,DCT DULLES PHASE II LLC,Sterling,Loudoun,VA,38.99172,-77.448555,Unknown,,,High,Unknown,2024-04-10
+1597,DC 21/IAD 98,BCORE COPT DC-21 LLC,Sterling,Loudoun,VA,39.01946,-77.434006,Unknown,,,High,Unknown,2024-04-10
+1598,DCT DULLES DOWNS Land Bay A,DCT DULLES DOWNS LLC,Sterling,Loudoun,VA,38.991177,-77.44137,Unknown,,,High,Unknown,2025-08-08
+1600,DCT DULLES DOWNS Land Bay B,DCT DULLES DOWNS LLC,Sterling,Loudoun,VA,38.990135,-77.437294,Unknown,,,High,Unknown,2025-08-08
+1601,DCT DULLES PHASE II,DCT DULLES PHASE II LLC,Sterling,Loudoun,VA,38.988132,-77.450516,Unknown,,,High,Unknown,2025-08-08
+1602,DIGITAL STERLING PREMIER,DIGITAL STERLING PREMIER LLC,Sterling,Loudoun,VA,38.99004,-77.43468,Unknown,,,High,Unknown,2024-04-10
+1609,DULLES NCP LLC,DULLES NCP LLC,Sterling,Loudoun,VA,38.9824,-77.42485,Unknown,,,High,Unknown,2024-04-10
+1614,FR SUMMIT AWS,FR SUMMIT LLC,Sterling,Loudoun,VA,38.98871,-77.44765,Unknown,,,High,Unknown,2024-04-10
+1615,GI TC 45360 SEVERN WAY LLC,GI TC 45360 SEVERN WAY LLC,Sterling,Loudoun,VA,39.021675,-77.432915,Unknown,,,High,Unknown,2024-04-10
+1617,IAD2 Evoque Cyxtera,22810-22860 INTERNATIONAL DRIVE LLC,Sterling,Loudoun,VA,38.984196,-77.42402,Unknown,,,High,Unknown,2024-04-10
+1618,IAD3 Evoque Cyxtera,22995 WILDER COURT LLC,Sterling,Loudoun,VA,38.98106,-77.444336,Unknown,,,High,Unknown,2024-04-10
+1619,IAD57 Data Center,,Sterling,Loudoun,VA,38.98704,-77.4426,Unknown,,,High,Unknown,2025-06-19
+1622,MARIES TECH PARK LLC,Amazon,Sterling,Loudoun,VA,39.024,-77.4195,Unknown,,,High,Unknown,2024-04-10
+1623,MECP1 ASHBURN 1 LLC,,Sterling,Loudoun,VA,39.028484,-77.42769,Unknown,,,High,Unknown,2024-08-07
+1625,MECP2 ASHBURN 2 LLC,,Sterling,Loudoun,VA,39.03041,-77.429016,Unknown,,,High,Unknown,2024-08-07
+1626,MECP3 ASHBURN 3 LLC,,Sterling,Loudoun,VA,39.03235,-77.42991,Unknown,,,High,Unknown,2025-08-06
+1631,NV-4 CYRUSONE LLC,CyrusOne,Sterling,Loudoun,VA,38.984684,-77.42581,Medium (11-50 MW),13,13,High,Unknown,2024-04-10
+1632,NV-8 CYRUSONE,CyrusOne,Sterling,Loudoun,VA,39.021248,-77.41337,Unknown,,,High,Unknown,2024-04-10
+1634,NVA01 STACK INFRASTRUCTURE,"SI NVA01, LLC",Sterling,Loudoun,VA,39.004543,-77.44198,Unknown,,,High,Unknown,2024-04-10
+1643,QTS Ashburn Data Center - Building 1 (ASH1),ASHBURN ACQUISITION CO II LLC,Sterling,Loudoun,VA,38.995537,-77.455315,Unknown,,,High,Unknown,2024-04-10
+1644,QTS Ashburn Data Center - Building 2 (ASH2),QTS Data Centers,Sterling,Loudoun,VA,38.995434,-77.456924,Unknown,,,High,Unknown,2024-04-10
+1645,QTS Ashburn-Moran,QTS DULLES LLC,Sterling,Loudoun,VA,38.99446,-77.44814,Unknown,,,High,Unknown,2024-04-10
+1646,QTS BRODERICK ACQUISITION CO LLC,QTS INVESTMENT PROPERTIES ASHBURN LLC,Sterling,Loudoun,VA,38.999104,-77.44982,Unknown,,,High,Unknown,2024-04-10
+1649,Sterling Data Center,,Sterling,Loudoun,VA,38.99129,-77.4414,Unknown,,,High,Unknown,2025-06-19
+1651,Vantage Data Centers Ashburn I Campus - Building VA16,,Sterling,Loudoun,VA,38.99909,-77.44114,Unknown,,,High,Unknown,2025-08-08
+1652,Vantage Data Centers Ashburn II Campus,VANTAGE DATA CENTERS VA2 LLC,Sterling,Loudoun,VA,38.997974,-77.43019,Unknown,,,High,Unknown,2025-08-01
+1653,VANTAGE DATA CENTERS VA11,VANTAGE DATA CENTERS VA11 LLC,Sterling,Loudoun,VA,39.002132,-77.43738,Unknown,,,High,Unknown,2024-04-10
+1654,VANTAGE DATA CENTERS VA12,VANTAGE DATA CENTERS VA12 LLC,Sterling,Loudoun,VA,39.003056,-77.4401,Unknown,,,High,Unknown,2024-04-10
+1655,VERISIGN INC,VERISIGN INC,Sterling,Loudoun,VA,38.997738,-77.44368,Unknown,,,High,Unknown,2024-04-10
+1660,Amazon AWS IAD - Quail Campus,,Stone Ridge,Loudoun,VA,38.94839,-77.55884,Unknown,,,High,Unknown,2024-04-10
+1661,Microsoft Growth Mindset Campus - Building IAD11,Microsoft,Stone Ridge,Loudoun,VA,38.948166,-77.55538,Unknown,,,High,Unknown,2024-04-10
+1664,ELIAS DC ASSETS,ELIAS DC ASSETS LLC,Tysons,Fairfax,VA,38.91998,-77.21348,Unknown,,,High,Unknown,2024-04-10
+1676,Sabey Data Centers - Columbia,,East Wenatchee,Douglas,WA,47.4067,-120.187,Unknown,,,High,Unknown,2025-08-14
+1677,Equinix Data Center,,Kent,King,WA,47.42195,-122.247,Unknown,,,High,Unknown,2025-08-14
+1678,TierPoint - Spokane Data Center (SPO03),,Liberty Lake,Spokane,WA,47.67205,-117.096,Unknown,,,High,Unknown,2025-08-14
+1679,Csquare Seattle Data Center,,Lynnwood,Snohomish,WA,47.84165,-122.302,Unknown,,,High,Unknown,2025-08-14
+1680,Digital Fortress Data Center,,Lynnwood,Snohomish,WA,47.82266,-122.289,Unknown,,,High,Unknown,2025-08-14
+1681,Microsoft Malaga Campus,Microsoft,Malaga,Chelan,WA,47.3591,-120.159,Unknown,,,High,Unknown,2025-06-19
+1683,State Data Center,,Olympia,Thurston,WA,47.03483,-122.895,Unknown,,,High,Unknown,2025-08-14
+1684,North Olympic Peninsula Data Centers,,Port Hadlock-Irondale,Jefferson,WA,48.04007,-122.785,Unknown,,,High,Unknown,2025-08-14
+1685,CyrusOne Quincy,CyrusOne,Quincy,Grant,WA,47.24391,-119.87,Unknown,,,High,Unknown,2025-08-14
+1686,H5 Data Center,H5 Data Centers,Quincy,Grant,WA,47.247917,-119.82491,Large (51-99 MW),82,82,High,Unknown,2025-08-14
+1687,Vantage Data Center,,Quincy,Grant,WA,47.24988,-119.814,Unknown,,,High,Unknown,2025-08-14
+1689,Digital Fortress Seattle Data Center,,Seattle,King,WA,47.49397,-122.294,Unknown,,,High,Unknown,2025-08-14
+1691,Digital Reality Data Center,Digital Reality,Seattle,King,WA,47.614384,-122.33889,Medium (11-50 MW),13,13,High,Unknown,2026-06-11
+1692,H5 Data Centers,,Seattle,King,WA,47.61901,-122.337,Unknown,,,High,Unknown,2025-08-14
+1693,Seattle EdgeConneX Edge Data Center,EdgeConnex,Seattle,King,WA,47.49822,-122.29,Small (0-10 MW),4.5,4.5,High,Unknown,2025-08-04
+1695,TierPoint - Seattle Data Center,,Seattle,King,WA,47.61893,-122.349,Unknown,,,High,Unknown,2025-08-14
+1696,Csquare Seattle SEA2-A Data Center,,Tukwila,King,WA,47.44046,-122.256,Unknown,,,High,Unknown,2025-08-14
+1703,Expedient Milwaukee (MKE1) Data Center,,Franklin,Milwaukee,WI,42.86316,-87.9779,Small (0-10 MW),1.6,1.6,High,Unknown,2025-09-02
+1710,Microsoft Fairwater Data Center,Microsoft,Mount Pleasant,Racine,WI,42.68015,-87.90021,"Mega campus (>1,000 MW)","450-3,300",,High,Unknown,2025-09-16

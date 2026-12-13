@@ -1,0 +1,17 @@
+{
+  "name": "us-data-center-atlas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Maps of operating U.S. data centers and local restrictions on them. DPI 851M midterm.",
+  "type": "module",
+  "scripts": {
+    "fetch": "node scripts/fetch_fractracker.mjs",
+    "build": "node scripts/build.mjs",
+    "verify": "python3 scripts/verify.py",
+    "serve": "python3 -m http.server 8000"
+  },
+  "dependencies": {
+    "d3-dsv": "^3.0.1",
+    "d3-geo": "^3.1.1"
+  }
+}

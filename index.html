@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>U.S. Data Center Atlas</title>
+<meta name="description" content="Maps of operating U.S. data centers and of the local rules passed to restrict them, built from FracTracker Alliance and the Data Center Policy Database.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#operating">U.S. Data Center Atlas</a>
+    <nav class="tabs" aria-label="Sections">
+      <a href="#operating" data-tab="operating">Operating data centers</a>
+      <a href="#restrictions" data-tab="restrictions">Local restrictions</a>
+      <a href="#howto" data-tab="howto">How Claude built this site</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+<p class="loading" id="loading">Loading the data…</p>
+
+<!-- ============================ 1. OPERATING DATA CENTERS ============================ -->
+<section id="operating" class="page" hidden>
+  <p class="kicker">Section 1 · Operating data centers</p>
+  <h1 id="opTitle"></h1>
+  <p class="lede" id="opLede"></p>
+  <div class="kpis" id="opKpis"></div>
+
+  <div class="mapcard">
+    <div class="mapcol">
+      <div class="controls">
+        <form id="opSearchForm" role="search">
+          <label for="opSearch">Search name, operator, city or state</label>
+          <div class="searchrow">
+            <input id="opSearch" type="search" placeholder="e.g. Equinix, Ashburn, GA" autocomplete="off">
+            <button type="submit">Search</button>
+            <button type="button" id="opClear" class="ghost">Clear</button>
+          </div>
+        </form>
+        <div class="zoomer" data-map="op"><button type="button" data-z="in" aria-label="Zoom in">+</button><button type="button" data-z="out" aria-label="Zoom out">−</button><button type="button" data-z="reset">Reset</button></div>
+      </div>
+      <div class="mapbox"><svg id="opMap" viewBox="0 0 975 610" role="img" aria-label="Map of operating data centers in the United States"></svg></div>
+      <div class="legend" id="opLegend"></div>
+    </div>
+    <aside class="panel" id="opPanel" aria-live="polite"></aside>
+  </div>
+
+  <h2>Operating data centers by state</h2>
+  <p class="sub" id="opTableNote"></p>
+  <div class="tablewrap"><table id="opTable"></table></div>
+
+  <div class="source" id="opSource"></div>
+</section>
+
+<!-- ============================== 2. LOCAL RESTRICTIONS ============================== -->
+<section id="restrictions" class="page" hidden>
+  <p class="kicker">Section 2 · Local restrictions</p>
+  <h1 id="rsTitle"></h1>
+  <p class="lede" id="rsLede"></p>
+  <div class="kpis" id="rsKpis"></div>
+
+  <div class="mapcard">
+    <div class="mapcol">
+      <div class="controls">
+        <div>
+          <span class="ctl-label">Show</span>
+          <div class="seg" id="rsType">
+            <button type="button" data-v="all" class="on">All types</button>
+            <button type="button" data-v="moratorium">Moratoria</button>
+            <button type="button" data-v="ban">Bans</button>
+            <button type="button" data-v="zoning">Zoning &amp; other rules</button>
+          </div>
+          <label class="check"><input type="checkbox" id="rsHideExpired"> Hide expired moratoria</label>
+        </div>
+        <div class="zoomer" data-map="rs"><button type="button" data-z="in" aria-label="Zoom in">+</button><button type="button" data-z="out" aria-label="Zoom out">−</button><button type="button" data-z="reset">Reset</button></div>
+      </div>
+      <p class="sub" id="rsSummary"></p>
+      <div class="mapbox"><svg id="rsMap" viewBox="0 0 975 610" role="img" aria-label="County map of local data center restrictions"></svg></div>
+      <div class="legend" id="rsLegend"></div>
+    </div>
+    <aside class="panel" id="rsPanel" aria-live="polite"></aside>
+  </div>
+
+  <h2>Local restrictions by state</h2>
+  <p class="sub" id="rsTableNote"></p>
+  <div class="tablewrap"><table id="rsTable"></table></div>
+
+  <h2>When they passed, and where</h2>
+  <p class="sub" id="rsChartNote"></p>
+  <div class="charts">
+    <figure class="chart" id="chartLine">
+      <figcaption><b>Local actions passed per year</b> · Datawrapper line chart</figcaption>
+      <!-- DATAWRAPPER-EMBED -->
+      <iframe title="Local actions passed per year" aria-label="Line chart" id="datawrapper-chart-H3hbC" src="https://datawrapper.dwcdn.net/H3hbC/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="481" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
+      <!-- /DATAWRAPPER-EMBED -->
+      <p class="chartlink" id="dwLink">Open the chart on its own: <a href="https://www.datawrapper.de/_/H3hbC/" target="_blank" rel="noopener">datawrapper.de/_/H3hbC ↗</a> · <a href="data/charts/policies_per_year.csv">data (CSV)</a></p>
+    </figure>
+    <figure class="chart" id="chartTree">
+      <figcaption><b>Local restrictions by state and type</b> · Flourish treemap</figcaption>
+      <!-- FLOURISH-EMBED -->
+      <div class="pending">This chart has not been published yet. Its data file is <a href="data/charts/policies_by_state_type.csv">policies_by_state_type.csv</a>.</div>
+      <!-- /FLOURISH-EMBED -->
+      <p class="chartlink" id="flLink"></p>
+    </figure>
+  </div>
+
+  <div class="source" id="rsSource"></div>
+</section>
+
+<!-- ========================== 4. HOW CLAUDE BUILT THIS SITE ========================== -->
+<section id="howto" class="page prose" hidden>
+  <p class="kicker">Section 4 · How Claude built this site</p>
+  <h1>How Claude built this site</h1>
+  <p class="lede">This is a midterm project for DPI 851M at the Harvard Kennedy School. Weiyu Tian directed the work; Claude wrote the code, ran the checks and published the pages. This page records what was actually done, where the data came from, and what the maps cannot tell you.</p>
+
+  <h2>1. The sources</h2>
+  <div id="howSources"></div>
+
+  <h2>2. What is included</h2>
+  <div id="howRules"></div>
+
+  <h2>3. Cleaning decisions</h2>
+  <div id="howCleaning"></div>
+
+  <h2>4. How reliable are the sources?</h2>
+  <div id="howReliability"></div>
+
+  <h2>5. Checks run on the data</h2>
+  <p>The build script runs these checks every time and writes the results here and to <a href="docs/VALIDATION.md">docs/VALIDATION.md</a>. Nothing in this table is typed by hand.</p>
+  <div class="tablewrap"><table id="howChecks"></table></div>
+
+  <h2>6. How the numbers are produced and verified</h2>
+  <div id="howVerify"></div>
+
+  <h2>7. Steps and prompts</h2>
+  <div id="howPrompts"></div>
+
+  <h2>8. Updating the data</h2>
+  <div id="howUpdate"></div>
+
+  <h2>9. Known problems</h2>
+  <div id="howKnown"></div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap" id="footer"></div>
+</footer>
+
+<div class="tip" id="tip" role="tooltip" hidden></div>
+<script src="assets/vendor/d3.min.js"></script>
+<script src="assets/prompts.js"></script>
+<script src="assets/howto.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
