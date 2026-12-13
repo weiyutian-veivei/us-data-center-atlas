@@ -11,6 +11,8 @@ window.HOW_PROMPTS = `
 <p>This one prompt set the rules for everything below. It also named the three required sections, the two sources, the two charts and the GitHub Pages deployment.</p>
 
 <div class="prompt"><span class="who">Prompt 3 · Weiyu</span>“下载好了” (“They’re downloaded”), after saving the two source files to her computer so Claude could read them.</div>
+<div class="prompt"><span class="who">Prompts 4 onward · Weiyu</span>Short messages while publishing: choosing to have ChatGPT (which is linked to her Flourish account) build the treemap, asking where to click on GitHub to create the repository and switch on Pages, and pasting the finished Flourish link.</div>
+<div class="prompt"><span class="who">Prompt written by Claude, given to ChatGPT by Weiyu</span>“Create a Flourish Treemap (Hierarchy template) from the attached CSV and publish it publicly. Use the CSV exactly as given … Nesting: State, then Policy type. Size by: Policies. … Do not change, add, merge or drop any rows. … After publishing, report the public URL, the sum of all values and the number of states shown.”</div>
 
 <h3>What Claude did, step by step</h3>
 <ol>
@@ -23,7 +25,7 @@ window.HOW_PROMPTS = `
   <li><b>Built the operating-sites map</b> (prompts 13 to 16, 36, 37, 40, 41): dots sized by class, orange for pushback, dashed for uncertain locations, zoom, tooltips, a details box with pushback links, search on Enter, and a state table with column definitions.</li>
   <li><b>Combined them</b> into one site with tabs, operating data centers first (prompt 17), and checked desktop and phone widths in light and dark mode (prompt 18).</li>
   <li><b>Wrote an independent check</b> (<code>scripts/verify.py</code>) that recounts everything from the raw files in a second language and compares it with the site (prompt 27).</li>
-  <li><b>Made the two charts</b> from files written by the build (prompts 9 to 11, 30 to 32): the per-year line chart in Datawrapper and the state-by-type treemap in Flourish, then embedded both with the embed codes those services provide (prompt 33).</li>
+  <li><b>Made the two charts</b> from files written by the build (prompts 9 to 11, 30 to 32). Claude built and published the per-year line chart in Weiyu’s Datawrapper account through the browser. Claude could not sign in to Flourish, so ChatGPT built the state-by-type treemap in Weiyu’s Flourish account from the build’s CSV. Claude then opened the published treemap, read the data it contains and compared it row by row with the CSV: the rows are identical. Both charts are embedded with the embed codes those services provide (prompt 33).</li>
   <li><b>Wrote this page</b> (prompt 28) and <b>published</b> the repository to GitHub Pages (prompts 34 and 35).</li>
 </ol>
 
@@ -41,6 +43,7 @@ window.HOW_KNOWN = `
   <li><b>Towns spanning several counties</b> are drawn in the first county the database lists, which is not always where most of the town is. Aurora, Illinois is listed with DuPage first, so its policies make DuPage County look busier than it is.</li>
   <li><b>Moratoria with an end date earlier than their passage date: {badEnd}.</b> They are shown as expired, as the dates say, but one of each pair of dates is probably a typing error.</li>
   <li><b>“Zoning &amp; other rules” is a catch-all.</b> It includes a few tax exemptions and transmission items that do not restrict data centers. They are kept because the assignment’s rule is “local and passed”, and they are counted in the checks table above.</li>
+  <li><b>The treemap’s colours are not the map’s colours.</b> It was built by a second AI tool, which used shades of blue instead of the red, amber and blue used on the map, and its legend lists every state. The data is right; the styling is not consistent with the rest of the page.</li>
   <li><b>Sites sharing one address</b> sit exactly on top of each other on the map. Use the state list or search to reach each one.</li>
   <li><b>The policy file must be downloaded by hand</b> at every update; the site offers no address a script can fetch.</li>
   <li><b>Both sources change weekly.</b> Every number on this site describes the files retrieved on the date shown in the footer, not today.</li>
