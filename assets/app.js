@@ -438,8 +438,5 @@
 
   /* ================================================================ SECTION 4 + footer */
   if (window.renderHowTo) window.renderHowTo({ S, O, R, K: B && B.stats, fmt, day, esc, andList, pct, plural, link });
-  $('#footer').innerHTML = `<p><b>U.S. Data Center Atlas</b> · Weiyu Tian · DPI 851M midterm, Harvard Kennedy School · Data retrieved ${day(S.asOf)}</p>
-    <p>Operating sites: data provided by FracTracker Alliance (${asOfYear}), <a href="https://www.fractracker.org/data-centers/" target="_blank" rel="noopener">fractracker.org/data-centers</a>. Local restrictions: Bridges et al. (2026), The Data Center Policy Database, <a href="https://doi.org/10.17613/PVSTG-4A775" target="_blank" rel="noopener">doi.org/10.17613/PVSTG-4A775</a>. Town locations in section 3: GeoNames, CC BY 4.0. Base map: U.S. Census Bureau boundaries via us-atlas.</p>
-    <p>Both sources are still being compiled. A blank area means nothing has been logged there, not that nothing exists.</p>`;
   route();
 })();

@@ -20,5 +20,5 @@ window.HOW_KNOWN = `
   <li><b>Section 3 rests on a logging date.</b> FracTracker’s date is when a row was typed in, not when a project was announced, so “the proposal came first” really means “the proposal was logged first”. County-level restrictions are measured from the centre of the county. The section shows an association and cannot show that proposals cause restrictions.</li>
   <li><b>Sites sharing one address</b> sit exactly on top of each other on the map. Use the state list or search to reach each one.</li>
   <li><b>The policy file must be downloaded by hand</b> at every update; the site offers no address a script can fetch.</li>
-  <li><b>Both sources change weekly.</b> Every number on this site describes the files retrieved on the date shown in the footer, not today.</li>
+  <li><b>Both sources change weekly.</b> Every number on this site describes the files retrieved on the “Last updated” date in each section, not today.</li>
 </ul>`;
