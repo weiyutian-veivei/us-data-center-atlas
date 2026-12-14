@@ -62,7 +62,7 @@ window.renderHowTo = function ({ S, O, R, K, fmt, day, esc, andList, pct, plural
       <li>The Datawrapper and Flourish charts were each made from a CSV written by the build, <code>data/charts/policies_per_year.csv</code> and <code>data/charts/policies_by_state_type.csv</code>, so they share the map’s definitions.</li>
     </ul>`;
 
-  const fill = (html) => (html || '').replace(/\{(corrections|total|badEnd)\}/g, (m, k) => ({ corrections: fmt(R.corrections.length), total: fmt(R.total), badEnd: esc(check('Moratoria whose end date is before').result || '0') }[k]));
+  const fill = (html) => (html || '').replace(/\{(corrections|total|badEnd|noStates)\}/g, (m, k) => ({ noStates: fmt(noSites.length), corrections: fmt(R.corrections.length), total: fmt(R.total), badEnd: esc(check('Moratoria whose end date is before').result || '0') }[k]));
   $('#howPrompts').innerHTML = fill(window.HOW_PROMPTS);
   $('#howUpdate').innerHTML = `
     <ol>

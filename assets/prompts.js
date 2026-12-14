@@ -1,7 +1,7 @@
 /* Section 4, parts 7 and 9: the prompts that were actually given and the problems that remain.
    Written by hand as a record of the work. Counts appear as {tokens} that howto.js fills from stats.json. */
 window.HOW_PROMPTS = `
-<p>The site was built by prompting Claude. Weiyu first pasted the assignment and asked Claude to read it before building anything. One main prompt then set the rules for the whole build: start from scratch and follow the instructor’s workflow, do not copy his code, produce every number from the source data with scripts, validate the data, report problems instead of hiding them, and do not write the AI statement. The remaining messages were short: confirming that the two source files had been downloaded, asking for section 3 to be added, and passing a prompt to ChatGPT, which built the Flourish treemap from the data file this build produced.</p>
+<p>I had Claude create some rules to use when creating the two datasets, including not using any of the instructor’s code to calculate the values in the datasets. While doing this, I also created a treemap to show some of the information and realized the colors didn’t match the colors on the map. I had GPT correct this for me. While looking at FracTracker’s map to get the colors, I saw they have no operating sites shown in {noStates} states and D.C. They admit their list is not complete. Of the two datasets, the one created by the university to include policies relating to data centers, and has a DOI, also has errors, including one county in South Carolina listed as being in Alabama.</p>
 
 <h3>Where this build differs from the instructor’s</h3>
 <ul>
