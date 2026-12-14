@@ -1,7 +1,7 @@
 /* Section 4, parts 7 and 9: the prompts that were actually given and the problems that remain.
    Written by hand as a record of the work. Counts appear as {tokens} that howto.js fills from stats.json. */
 window.HOW_PROMPTS = `
-<p>I had Claude create some rules to use when creating the two datasets, including not using any of the instructor’s code to calculate the values in the datasets. While doing this, I also created a treemap to show some of the information and realized the colors didn’t match the colors on the map. I had GPT correct this for me. While looking at FracTracker’s map to get the colors, I saw they have no operating sites shown in {noStates} states and D.C. They admit their list is not complete. Of the two datasets, the one created by the university to include policies relating to data centers, and has a DOI, also has errors, including one county in South Carolina listed as being in Alabama.</p>
+<p>I gave Claude some rules to use when cleaning the two datasets and building the site, including not using any of the instructor’s code to calculate the values in the datasets. While doing this, I also had GPT create a treemap to show some of the information and realized the colors didn’t match the colors on the map. I had GPT correct this for me. While looking at FracTracker’s map to get the colors, I saw they have no operating sites shown in {noStates} states and D.C. They admit their list is not complete. Of the two datasets, the one created by the university to include policies relating to data centers, and has a DOI, also has errors, including one county in South Carolina listed as being in Alabama.</p>
 
 <h3>Where this build differs from the instructor’s</h3>
 <ul>
